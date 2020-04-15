@@ -1,3 +1,7 @@
+## 宝藏
+
+* [程序员专用搜索](https://github.com/fuzhengwei/CodeGuide/wiki/%E7%A8%8B%E5%BA%8F%E5%91%98%E4%B8%93%E7%94%A8%E6%90%9C%E7%B4%A2)
+
 ## Java/Spring
 
 * [`Spring线程池配置`](https://github.com/fuzhengwei/CodeGuide/wiki/Spring-%E7%BA%BF%E7%A8%8B%E6%B1%A0%E4%BD%BF%E7%94%A8)
