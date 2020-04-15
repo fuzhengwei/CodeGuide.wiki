@@ -1,6 +1,6 @@
 ## 宝藏
 
-* [程序员专用搜索](https://github.com/fuzhengwei/CodeGuide/wiki/%E7%A8%8B%E5%BA%8F%E5%91%98%E4%B8%93%E7%94%A8%E6%90%9C%E7%B4%A2)
+* [`程序员专用搜索`](https://github.com/fuzhengwei/CodeGuide/wiki/%E7%A8%8B%E5%BA%8F%E5%91%98%E4%B8%93%E7%94%A8%E6%90%9C%E7%B4%A2)
 
 ## Java/Spring
 
