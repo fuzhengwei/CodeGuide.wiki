@@ -1,5 +1,6 @@
 ## 头条
 
+* [`MAC Git 使用技巧 by 老中医`](https://github.com/fuzhengwei/CodeGuide/wiki/MAC-Git-%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7-by-%E8%80%81%E4%B8%AD%E5%8C%BB)
 * [`程序员专用搜索`](https://github.com/fuzhengwei/CodeGuide/wiki/%E7%A8%8B%E5%BA%8F%E5%91%98%E4%B8%93%E7%94%A8%E6%90%9C%E7%B4%A2)
 * [`不是一行代码写的好就能当架构师`](https://github.com/fuzhengwei/CodeGuide/wiki/%E4%B8%8D%E6%98%AF%E4%B8%80%E8%A1%8C%E4%BB%A3%E7%A0%81%E5%86%99%E7%9A%84%E5%A5%BD%E5%B0%B1%E8%83%BD%E5%BD%93%E6%9E%B6%E6%9E%84%E5%B8%88%EF%BC%8C%E8%87%B3%E5%B0%91%E4%BD%A0%E8%A6%81%EF%BC%81)
 * [`谢飞机简历模板`](https://github.com/fuzhengwei/CodeGuide/wiki/%E8%B0%A2%E9%A3%9E%E6%9C%BA%E7%AE%80%E5%8E%86%E6%A8%A1%E6%9D%BF.md)
