@@ -1,6 +1,6 @@
 **mysql 官方手册**
-[https://dev.mysql.com/doc/refman/5.7/en](https://dev.mysql.com/doc/refman/5.7/en)
-[http://mysql.taobao.org/monthly/2019/06/](http://mysql.taobao.org/monthly/2019/06/)
+- [https://dev.mysql.com/doc/refman/5.7/en](https://dev.mysql.com/doc/refman/5.7/en)
+- [http://mysql.taobao.org/monthly/2019/06/](http://mysql.taobao.org/monthly/2019/06/)
 
 ## 一、关键字
 	1. 聚簇索引 （ClusteredIndex）
@@ -84,20 +84,21 @@ select id,age,name from user order by age limit 100,2
 	https://dev.mysql.com/doc/refman/5.7/en/explain-output.html
 
 **msyql 数据库  表物理存储信息**
-	查看存储路径
 	
-		```sql
-		show global variables like "%datadir%";
-		-> /usr/local/mysql/data
-			- ib_logfile0
-			- ib_logfile1
-			-> databaseName
-				- db.opt  
-				- user.frm  
-				- user.ibd 
-				- ibdata1
-		```
-		
+1. 查看存储路径
+	
+	```sql
+	show global variables like "%datadir%";
+	-> /usr/local/mysql/data
+		- ib_logfile0
+		- ib_logfile1
+		-> databaseName
+			- db.opt  
+			- user.frm  
+			- user.ibd 
+			- ibdata1
+	```
+			
 	```sql	
 	db.opt
 	->	default-character-set=utf8
@@ -113,9 +114,3 @@ select id,age,name from user order by age limit 100,2
 ## 七、参考
 
 - [https://zhuanlan.zhihu.com/p/109303259](https://zhuanlan.zhihu.com/p/109303259)
-
-
-
-
-
-
