@@ -1,3 +1,5 @@
+**[:memo: 首页](https://github.com/fuzhengwei/CodeGuide/wiki)**
+
 ## 头条
 
 * [`mysql index 理解`](https://github.com/fuzhengwei/CodeGuide/wiki/mysql-index-%E7%90%86%E8%A7%A3-By-backtrack)
