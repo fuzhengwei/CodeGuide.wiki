@@ -1,5 +1,3 @@
-# mysql index 理解
-
 **mysql 官方手册**
 [https://dev.mysql.com/doc/refman/5.7/en](https://dev.mysql.com/doc/refman/5.7/en)
 [http://mysql.taobao.org/monthly/2019/06/](http://mysql.taobao.org/monthly/2019/06/)
