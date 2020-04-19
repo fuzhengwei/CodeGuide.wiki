@@ -18,9 +18,10 @@
 </div>
 <br/>
 
-|   序号  |   图标  |   专栏文章  |   源码下载  |   状态  |
+|   序号  |   图标  |   专栏文章  |   资源下载  |   状态  |
 |   :---:   |   :---:   |   :---    |   :---    |   :---:   |
-|   1   |   :sound: |   [`Netty4.x专题`](#sound-Netty4专题)  |   [itstack-demo-netty](https://github.com/fuzhengwei/itstack-demo-netty ) |   [√]   |
+|   0   |   :volcano: |   `网络调试助手`  |   [NetAssist下载](https://download.csdn.net/download/yao__shun__yu/11835105) |   [√]   |
+|   1   |   :sound: |   [`Netty4.x专题`](#sound-Netty4专题)  |   [itstack-demo-netty](https://github.com/fuzhengwei/itstack-demo-netty) |   [√]   |
 |   2   |   :electric_plug: |   [`手写RPC框架`](#electric_plug-手写RPC框架) |   [itstack-demo-rpc](https://github.com/fuzhengwei/itstack-demo-rpc)  |   [√]     |
 |   3   |   :computer:  |   [`用Java实现JVM`](#computer-用Java实现JVM)  |   [itstack-demo-jvm](https://github.com/fuzhengwei/itstack-demo-jvm)  |   [√]     |
 |   4   |   :ghost: |   [`基于JavaAgent的全链路监控`](#ghost-基于JavaAgent的全链路监控)   |   [itstack-demo-agent](https://github.com/fuzhengwei/itstack-demo-agent ) |   [√]     |
@@ -36,6 +37,9 @@
 |   14  |   :paw_prints:    |   [`我的大学四年到毕业工作5年的学习资源和面试汇总`](#paw_prints-我的大学四年到毕业工作5年的学习路线资源和面试汇总)   |   [https://pan.baidu.com/s/4mmX7sDy - （if链接失效，加我微信：fustack）](https://pan.baidu.com/s/4mmX7sDy)    |   [√]     |
 |   15  |   :walking:    |   [`Netty+JavaFx实战：仿桌面版微信聊天`](#walking-Netty仿桌面版微信聊天)   |   [itstack-naive-chat](https://github.com/itstack-naive-chat)    |   [√]     |
 |   16  |   :bookmark_tabs:    |   [`JDK1.8新特性41个案例讲解`](https://bugstack.cn/itstack-demo-any/2019/12/10/%E6%9C%89%E7%82%B9%E5%B9%B2%E8%B4%A7-Jdk1.8%E6%96%B0%E7%89%B9%E6%80%A7%E5%AE%9E%E6%88%98%E7%AF%87(41%E4%B8%AA%E6%A1%88%E4%BE%8B).html)   |   [itstack-demo-jdk8](https://github.com/fuzhengwei/itstack-demo-jdk8)    |   [√]     |
+|   17  |   :bike:    |   [`字节码编程专栏`](#bike-字节码编程专栏)   |   [itstack-demo-bytecode](https://github.com/fuzhengwei/itstack-demo-bytecode)    |   [√]     |
+
+**如果**，以上某些资源不能下载获取，可以添加作者：小傅哥，微信(fustack)
 
 ## :sound: Netty4专题
 
@@ -197,6 +201,10 @@
 *使用JavaFx、Netty4.x、SpringBoot、Mysql等技术栈和偏向于DDD领域驱动设计方式，搭建的仿桌面版微信聊天工程实现通信核心功能。如果本项目能为您提供帮助，请给予支持(关注、点赞、分享)！*
 
 - [`Netty+JavaFx实战：仿桌面版微信聊天`](https://chat.istack.org)
+
+## :bike: 字节码编程专栏
+
+- [`字节码编程，Javassist篇一《基于javassist的第一个案例helloworld》`](#) - 更新中
 
 ---
 
