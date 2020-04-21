@@ -1,9 +1,9 @@
-MS SEAL - MACOX 10.15.4 编译
+**`MS SEAL - MACOX 10.15.4 编译`**
 
-# GitHub 地址
+## GitHub 地址
 	https://github.com/microsoft/SEAL
 
-# 编译流程
+## 编译流程
 
 0. 下载源码
 	
@@ -78,15 +78,43 @@ MS SEAL - MACOX 10.15.4 编译
 	[  PASSED  ] 239 tests.
 	```
 
+6. 运行测试代码
 
-# 问题处理
+	```java
+	native/bin/sealexamples
+	```
+	
+	**运行结果**
+	
+	```java
+	Microsoft SEAL version: 3.4.5
+	+---------------------------------------------------------+
+	| The following examples should be executed while reading |
+	| comments in associated files in native/examples/.       |
+	+---------------------------------------------------------+
+	| Examples                   | Source Files               |
+	+----------------------------+----------------------------+
+	| 1. BFV Basics              | 1_bfv_basics.cpp           |
+	| 2. Encoders                | 2_encoders.cpp             |
+	| 3. Levels                  | 3_levels.cpp               |
+	| 4. CKKS Basics             | 4_ckks_basics.cpp          |
+	| 5. Rotation                | 5_rotation.cpp             |
+	| 6. Performance Test        | 6_performance.cpp          |
+	+----------------------------+----------------------------+
+	[      0 MB] Total allocation from the memory pool
+
+	> Run example (1 ~ 6) or exit (0): 1
+	```
+
+## 问题处理
 	
 1.	error: unknown type name 'uint8_t'
 		
 	```java	
 	ref => https://stackoverflow.com/questions/46872922/broken-c-std-libraries-on-macos-high-sierra-10-13
-	resolved => 
 	```
+	
+	**resolved => **
 	
 	- environment
 	
