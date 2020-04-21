@@ -114,7 +114,7 @@
 	ref => https://stackoverflow.com/questions/46872922/broken-c-std-libraries-on-macos-high-sierra-10-13
 	```
 	
-	**resolved => **
+	**resolved =>**
 	
 	- environment
 	
