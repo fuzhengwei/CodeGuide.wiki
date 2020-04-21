@@ -240,12 +240,12 @@
 
 感谢以下人员对本仓库做出的贡献，当然不仅仅只有这些贡献者，这里就不一一列举了。如果你希望被添加到这个名单中，并且提交过 Issue 或者 PR，请与我联系。
 
-<a href="https://github.com/linw7">
-    <img src="https://avatars0.githubusercontent.com/u/3761578?s=460&v=4" style="border-radius:5px" width="50px">
+<a href="https://github.com/abc582915847">
+    <img src="https://avatars3.githubusercontent.com/u/9532167?s=88&u=e43345599ea457ea3a1de3c185fb54f6ab510a83&v=4" style="border-radius:5px" width="50px">
 </a> 
-<a href="https://github.com/g10guang">
+<a href="https://github.com/fuzhengwei">
     <img src="https://avatars0.githubusercontent.com/u/30902679?s=400&v=4" style="border-radius:5px" width="50px">
 </a> 
-<a href="https://github.com/g10guang">
+<a href="https://github.com/fuzhengwei">
     <img src="https://avatars1.githubusercontent.com/u/15908832?s=180&v=4" style="border-radius:5px" width="50px">
 </a>
