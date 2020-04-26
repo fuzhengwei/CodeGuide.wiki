@@ -1,12 +1,18 @@
 # 零、安装前准备工作
-##(1) 安装brew
+
+## (1) 安装brew
+
 [brew](https://brew.sh/)
+
 #### 执行以下指令安装
+
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
 <br>
+
 #### 切换国内mirror
+
 ```
 cd "$(brew --repo)"
 git remote set-url origin git://mirrors.ustc.edu.cn/brew.git
@@ -15,7 +21,9 @@ git remote set-url origin git://mirrors.ustc.edu.cn/homebrew-core.git
 ```
 
 <br>
+
 #### 替换Homebrew Bottles源
+
 对于bash用户
 ```
 echo 'export HOMEBREW_BOTTLE_DOMAIN=https://mirrors.ustc.edu.cn/homebrew-bottles' >> ~/.bash_profile
@@ -26,7 +34,9 @@ source ~/.bash_profile
 echo 'export HOMEBREW_BOTTLE_DOMAIN=https://mirrors.ustc.edu.cn/homebrew-bottles' >> ~/.zshrc
 source ~/.zshrc
 ```
+
 #### 最后执行
+
 ```
 brew update
 ```
@@ -34,7 +44,9 @@ brew update
 ```
 brew install kubectl
 ```
-建议给指令设置别名
+
+#### 建议给指令设置别名
+
 ```
 echo 'alias k=kubectl' >> ~/.zshrc 或者 ~/.bash_profile
 ```
@@ -52,6 +64,7 @@ Preferences -> Docker Engine
 ```
 
 # 二、根据版本下载k8s需要的images
+
 在关于中查看k8s的版本
 ![docker菜单](https://upload-images.jianshu.io/upload_images/5279793-4851874ddbff4c17.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 ![docker关于](https://upload-images.jianshu.io/upload_images/5279793-5e5b4cbe4ed3bd9a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
