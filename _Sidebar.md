@@ -2,6 +2,7 @@
 
 **:dragon_face: 头条**
 
+* [`java-concurrency`](http://tutorials.jenkov.com/java-concurrency/volatile.html)
 * [`让你彻底理解volatile`](https://github.com/fuzhengwei/CodeGuide/wiki/%E3%80%8A%E8%AE%A9%E4%BD%A0%E5%BD%BB%E5%BA%95%E7%90%86%E8%A7%A3volatile%E3%80%8BBy-%E4%BD%A0%E5%90%AC___)
 * [`谢飞机简历模板`](https://github.com/fuzhengwei/CodeGuide/wiki/%E8%B0%A2%E9%A3%9E%E6%9C%BA%E7%AE%80%E5%8E%86%E6%A8%A1%E6%9D%BF.md)
 * [`我哎面试官`](https://github.com/fuzhengwei/CodeGuide/wiki/%E6%88%91%E5%93%8E%E9%9D%A2%E8%AF%95%E5%AE%98)
@@ -35,6 +36,4 @@
 - [`JDK1.8新特性41个案例讲解`](https://bugstack.cn/itstack-demo-any/2019/12/10/%E6%9C%89%E7%82%B9%E5%B9%B2%E8%B4%A7-Jdk1.8%E6%96%B0%E7%89%B9%E6%80%A7%E5%AE%9E%E6%88%98%E7%AF%87(41%E4%B8%AA%E6%A1%88%E4%BE%8B).html)
 
 ### **[:rose: 转载分享](#转载分享)**
-### **[:love_letter: 与我联系](#与我联系)**
-### **[:golf: 参与贡献](#参与贡献)**
-### **[:bowtie: 致谢](#致谢)**
+### **[:love_letter: 与我联
