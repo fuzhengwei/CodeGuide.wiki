@@ -2,6 +2,7 @@
 
 **:dragon_face: 头条**
 
+* [`Github 搜索教程`](https://github.com/fuzhengwei/CodeGuide/wiki/Github-%E6%90%9C%E7%B4%A2%E6%95%99%E7%A8%8B)
 * [`java-concurrency`](http://tutorials.jenkov.com/java-concurrency/volatile.html)
 * [`让你彻底理解volatile`](https://github.com/fuzhengwei/CodeGuide/wiki/%E3%80%8A%E8%AE%A9%E4%BD%A0%E5%BD%BB%E5%BA%95%E7%90%86%E8%A7%A3volatile%E3%80%8BBy-%E4%BD%A0%E5%90%AC___)
 * [`谢飞机简历模板`](https://github.com/fuzhengwei/CodeGuide/wiki/%E8%B0%A2%E9%A3%9E%E6%9C%BA%E7%AE%80%E5%8E%86%E6%A8%A1%E6%9D%BF.md)
