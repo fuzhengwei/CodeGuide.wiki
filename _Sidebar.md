@@ -2,12 +2,15 @@
 
 **:dragon_face: 头条**
 
-* [`值得一看的好书`](https://github.com/fuzhengwei/CodeGuide/wiki/%E5%80%BC%E5%BE%97%E4%B8%80%E7%9C%8B%E7%9A%84%E5%A5%BD%E4%B9%A6)
 * [`Markdown插入数学公式`](https://github.com/fuzhengwei/CodeGuide/wiki/Markdown%E6%8F%92%E5%85%A5%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F-By-%E5%A4%8F%E6%B4%9B%E5%85%8B)
 * [`Spring源码分析`](https://github.com/fuzhengwei/CodeGuide/wiki/%E8%BF%99%E5%87%A0%E7%AF%87%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90%E5%80%BC%E5%BE%97%E7%9C%8B%E4%B8%80%E4%B8%8B)
 * [`Github 搜索教程`](https://github.com/fuzhengwei/CodeGuide/wiki/Github-%E6%90%9C%E7%B4%A2%E6%95%99%E7%A8%8B)
 * [`java-concurrency`](http://tutorials.jenkov.com/java-concurrency/volatile.html)
 * [`让你彻底理解volatile`](https://github.com/fuzhengwei/CodeGuide/wiki/%E3%80%8A%E8%AE%A9%E4%BD%A0%E5%BD%BB%E5%BA%95%E7%90%86%E8%A7%A3volatile%E3%80%8BBy-%E4%BD%A0%E5%90%AC___)
+
+**:kiss: 精选**
+
+* [`值得一看的好书`](https://github.com/fuzhengwei/CodeGuide/wiki/%E5%80%BC%E5%BE%97%E4%B8%80%E7%9C%8B%E7%9A%84%E5%A5%BD%E4%B9%A6)
 * [`谢飞机简历模板`](https://github.com/fuzhengwei/CodeGuide/wiki/%E8%B0%A2%E9%A3%9E%E6%9C%BA%E7%AE%80%E5%8E%86%E6%A8%A1%E6%9D%BF.md)
 
 **:calendar: 归档**
