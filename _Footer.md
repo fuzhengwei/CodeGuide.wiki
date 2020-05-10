@@ -1,1 +1,1 @@
-公众号：[`bugstack虫洞栈`](https://bugstack.cn/assets/images/qrcode.png) | [https://bugstack.cn](https://bugstack.cn) - 沉淀、分享、成长，让自己和他人都能有所收获！
+**公众号**：[**`bugstack虫洞栈`**](https://bugstack.cn/assets/images/qrcode.png) | [bugstack.cn](https://bugstack.cn) - 沉淀、分享、成长，让自己和他人都能有所收获！
