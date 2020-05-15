@@ -3,7 +3,9 @@
 **:dragon_face: 头条**
 
 * [`梅森旋转算法`](https://github.com/fuzhengwei/CodeGuide/wiki/%E6%A2%85%E6%A3%AE%E6%97%8B%E8%BD%AC%E7%AE%97%E6%B3%95%EF%BC%88Mersenne-twister%EF%BC%89%E7%94%9F%E6%88%90%E4%BC%AA%E9%9A%8F%E6%9C%BA%E6%95%B0)
-* [`Markdown插入数学公式`](https://github.com/fuzhengwei/CodeGuide/wiki/Markdown%E6%8F%92%E5%85%A5%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F-By-%E5%A4%8F%E6%B4%9B%E5%85%8B)
+* [`HotBlog收集`](https://github.com/fuzhengwei/CodeGuide/wiki/HotBlog)
+* [`Markdown插入数学公式`]
+(https://github.com/fuzhengwei/CodeGuide/wiki/Markdown%E6%8F%92%E5%85%A5%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F-By-%E5%A4%8F%E6%B4%9B%E5%85%8B)
 * [`Spring源码分析`](https://github.com/fuzhengwei/CodeGuide/wiki/%E8%BF%99%E5%87%A0%E7%AF%87%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90%E5%80%BC%E5%BE%97%E7%9C%8B%E4%B8%80%E4%B8%8B)
 * [`Github 搜索教程`](https://github.com/fuzhengwei/CodeGuide/wiki/Github-%E6%90%9C%E7%B4%A2%E6%95%99%E7%A8%8B)
 * [`java-concurrency`](http://tutorials.jenkov.com/java-concurrency/volatile.html)
