@@ -1,8 +1,8 @@
 作者：小傅哥
-<br/>博客：[https://bugstack.cn](https://bugstack.cn)
+<br/>博客：[https://bugstack.cn](https://bugstack.cn) - `原创系列专题`
 
 >沉淀、分享、成长，让自己和他人都能有所收获！
->
+
 ## 前言介绍
 Spring Boot + 领域驱动设计使得微服务越来越火热，而随着微服务越来越多，服务的治理就显得尤为重要。
 
