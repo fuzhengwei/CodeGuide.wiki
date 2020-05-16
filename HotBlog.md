@@ -7,5 +7,6 @@
 
 ## :leaves: 个人博客
 
+- [`小傅哥的bugstack虫洞栈`](https://bugstack.cn/) - 沉淀、分享、成长，让自己和他人都能有所收获！
 - [`王胖胖博客`](https://blog.csdn.net/wangwei19871103) - 创过业，考过研，学习能力强，肯吃苦，爱钻研，对游戏开发，unity客户端，java微服务，机器学习，深度学习等有所研究。对spring，springboot，springcloud netflix，alibaba，netty等框架源码有一定的研究。
 - [`泽东的简书博客`](https://www.jianshu.com/u/e94e2172c513) - 善于探究原理，编写核心知识，对docker，k8s有一定研究。
