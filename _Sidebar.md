@@ -2,6 +2,7 @@
 
 **:dragon_face: 头条**
 
+* [`小傅哥PDF的《字节码编程》下载`](http://book.bugstack.cn/#s/51Es_z_Q)
 * [`这种场景你还写ifelse你跟孩子坐一桌去吧`](https://github.com/fuzhengwei/CodeGuide/wiki/2020-03-07-%E8%BF%99%E7%A7%8D%E5%9C%BA%E6%99%AF%E4%BD%A0%E8%BF%98%E5%86%99ifelse%E4%BD%A0%E8%B7%9F%E5%AD%A9%E5%AD%90%E5%9D%90%E4%B8%80%E6%A1%8C%E5%8E%BB%E5%90%A7)
 * [`梅森旋转算法`](https://github.com/fuzhengwei/CodeGuide/wiki/%E6%A2%85%E6%A3%AE%E6%97%8B%E8%BD%AC%E7%AE%97%E6%B3%95%EF%BC%88Mersenne-twister%EF%BC%89%E7%94%9F%E6%88%90%E4%BC%AA%E9%9A%8F%E6%9C%BA%E6%95%B0)
 * [`HotBlog`](https://github.com/fuzhengwei/CodeGuide/wiki/HotBlog)
