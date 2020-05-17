@@ -5,7 +5,7 @@
 - [`阿里数据内核月报`](http://mysql.taobao.org/monthly/) - 阿里数据库内核月报非常好的数据库进阶资料，文章多为阿里数据库内核专家所写，有深度）中分析，那种数据库产品更被阿里的内核专家们青睐。
 - [`阿里淘宝中间件团队博客`](http://jm.taobao.org/) - 阿里中间件团队，是国内为数不多的极具技术挑战性的团队之一，依托于全球规模最大的阿里巴巴电子商务平台所带来的巨大流量和海量数据，以及对于电子商务平台固有的稳定性要求，使得团队有机会去面对一个又一个技术难题，创造一个又一个技术奇迹。在刚刚过去的“2015双十一网购狂欢节”中，912.17亿元销售奇迹背后的每一笔交易订单都和阿里中间件团队的技术小二们息息相关。
 - [`360 核心安全技术博客`](https://blogs.360.cn/) - 分享奇虎360公司的技术，与安全的互联网共同成长。病毒防护、安全监测、软件漏洞等方面有深入学习的文章。
-- [``](https://www.sei.cmu.edu/) - The SEI's mission is to support the nation’s defense by advancing the science, technologies, and practices needed to acquire, develop, operate, and sustain software systems that are innovative, affordable, trustworthy, and enduring.
+- [`https://www.sei.cmu.edu/`](https://www.sei.cmu.edu/) - The SEI's mission is to support the nation’s defense by advancing the science, technologies, and practices needed to acquire, develop, operate, and sustain software systems that are innovative, affordable, trustworthy, and enduring.
 
 ## :leaves: 个人博客
 
