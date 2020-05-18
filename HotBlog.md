@@ -16,3 +16,4 @@
 - [`五月君的Node.js技术栈`](https://www.nodejs.red/) - 作者从事Node.js Developer以来的学习历程，旨在为大家提供一个较详细的学习教程，侧重点更倾向于Node.js服务端所涉及的技术栈。
 - [`Bill.Lee的博客`](http://www.billi.cn/) - Bill.Lee，985毕业曾就职Oracle，热衷于技术探索，对数据库内核有一定的了解。也是Dubbo最早的社群管理员。日常会分享一些技术和生活以及成长类文章。
 - [`AI算法工程师手册`](http://www.huaxiaozhuan.com/) - 作者华校专，曾任阿里巴巴资深算法工程师、智易科技首席算法研究员，现任腾讯高级研究员，《Python 大战机器学习》的作者。
+- [`Parallel & Distributed Operating Systems Group`](https://pdos.csail.mit.edu/) - We at PDOS build and investigate software systems for parallel and distributed environments, and have conducted research in systems verification, operating systems, multi-core scalability, security, networking, mobile computing, language and compiler design, and systems architecture. PDOS builds high-performance, reliable, and working systems. We are part of MIT CSAIL.
