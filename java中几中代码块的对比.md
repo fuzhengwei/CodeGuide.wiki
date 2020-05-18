@@ -4,10 +4,10 @@
 
 ```java
 public void show(){
-        {
- 					System.out.println("局部代码块运行！");
-        }
+    {
+        System.out.println("局部代码块运行！");
     }
+}
 ```
 
 作用：`控制变量的生命周期`。
@@ -31,12 +31,12 @@ public void show(){
 ```java
 public class Apple{
     private String size;
-    		//构造代码块
-        {
-            System.out.println("构造代码块运行！");
-             size="大";
-        }
-}
+    //构造代码块
+    {
+        System.out.println("构造代码块运行！");
+        size="大";
+    }
+} 
 ```
 
 ## 3. 静态代码块 (使用static关键字声明的代码块)
