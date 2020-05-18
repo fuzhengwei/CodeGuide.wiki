@@ -55,3 +55,5 @@ static{
         System.out.println("静态代码块运行！");
     }
 ```
+
+>月球的企鹅 - https://www.jianshu.com/p/c56fced18901
