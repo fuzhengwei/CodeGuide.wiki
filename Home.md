@@ -277,6 +277,8 @@
     <img src="https://avatars1.githubusercontent.com/u/15908832?s=180&v=4" style="border-radius:5px" width="50px">
 </a>
 
+---
+
 **:gift_heart: 感谢大家对我资金的赞赏**
 
 | 时间       | 小伙伴     | 赞赏金额 |
