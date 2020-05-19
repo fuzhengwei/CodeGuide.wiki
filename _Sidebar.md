@@ -17,6 +17,7 @@
 
 * [`小傅哥的《字节码编程》`](http://book.bugstack.cn/#s/51Es_z_Q)
 * [`值得一看的好书`](https://github.com/fuzhengwei/CodeGuide/wiki/%E5%80%BC%E5%BE%97%E4%B8%80%E7%9C%8B%E7%9A%84%E5%A5%BD%E4%B9%A6)
+* [`值得一看的博客`](https://github.com/fuzhengwei/CodeGuide/wiki/HotBlog)
 * [`谢飞机简历模板`](https://github.com/fuzhengwei/CodeGuide/wiki/%E8%B0%A2%E9%A3%9E%E6%9C%BA%E7%AE%80%E5%8E%86%E6%A8%A1%E6%9D%BF.md)
 
 **:calendar: 归档**
