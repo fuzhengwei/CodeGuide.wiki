@@ -1,7 +1,3 @@
-# 通过 show status 来优化 MySQL 数据库  
-
-
-
 **关键字: mysql**
 
 1. 查看 MySQL 服务器配置信息  
