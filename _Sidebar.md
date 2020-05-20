@@ -3,6 +3,7 @@
 **:dragon_face: 头条**
 
 * [`小傅哥的《字节码编程》`](http://book.bugstack.cn/#s/51Es_z_Q)
+* [`mysql调优(show_status篇)`](https://github.com/fuzhengwei/CodeGuide/wiki/mysql%E8%B0%83%E4%BC%98(show_status%E7%AF%87))
 * [`Java正则表达式使用`](https://github.com/fuzhengwei/CodeGuide/wiki/Java%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%BD%BF%E7%94%A8)
 * [`扩展Kubernetes Scheduler`](https://github.com/fuzhengwei/CodeGuide/wiki/%E6%89%A9%E5%B1%95Kubernetes-Scheduler-By-%E6%B3%BD%E4%B8%9C)
 * [`java中几中代码块的对比`](https://github.com/fuzhengwei/CodeGuide/wiki/java%E4%B8%AD%E5%87%A0%E4%B8%AD%E4%BB%A3%E7%A0%81%E5%9D%97%E7%9A%84%E5%AF%B9%E6%AF%94)
