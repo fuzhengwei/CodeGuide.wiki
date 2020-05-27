@@ -27,7 +27,7 @@
 
 - [`2020年04月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B404%E6%9C%88)
 
-**:green_book: 专栏**
+**:ledger: 专栏**
 
 - [`重学 Java 设计模式`](https://bugstack.cn/itstack/itstack-demo-design.html)
 - [`字节码编程`](https://bugstack.cn/itstack/itstack-demo-bytecode.html)
