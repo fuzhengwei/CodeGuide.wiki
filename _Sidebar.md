@@ -2,6 +2,7 @@
 
 **:dragon_face: 头条**
 
+* [`工作内推`](https://github.com/fuzhengwei/CodeGuide/wiki/offer)
 * [`小傅哥的《字节码编程》PDF`](http://book.bugstack.cn/#s/51Es_z_Q)
 * [`mysql调优(show_status篇)`](https://github.com/fuzhengwei/CodeGuide/wiki/mysql%E8%B0%83%E4%BC%98(show_status%E7%AF%87))
 * [`Java正则表达式使用`](https://github.com/fuzhengwei/CodeGuide/wiki/Java%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%BD%BF%E7%94%A8)
