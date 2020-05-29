@@ -29,8 +29,8 @@
 
 **:ledger: 专栏**
 
-- [`重学 Java 设计模式`](https://bugstack.cn/itstack/itstack-demo-design.html)
-- [`字节码编程`](https://bugstack.cn/itstack/itstack-demo-bytecode.html)
+- [`重学 Java 设计模式`](https://github.com/fuzhengwei/CodeGuide/wiki#school_satchel-%E5%AE%9E%E6%88%98%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F)
+- [`字节码编程`](https://github.com/fuzhengwei/CodeGuide/wiki#bike-字节码编程专栏)
 
 **:books: 目录**
 
