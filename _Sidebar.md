@@ -2,20 +2,10 @@
 
 **:dragon_face: 头条**
 
-* [`工作内推`](https://github.com/fuzhengwei/CodeGuide/wiki/offer)
 * [`小傅哥的《字节码编程》PDF`](http://book.bugstack.cn/#s/51Es_z_Q)
-* [`mysql调优(show_status篇)`](https://github.com/fuzhengwei/CodeGuide/wiki/mysql%E8%B0%83%E4%BC%98(show_status%E7%AF%87))
 * [`Java正则表达式使用`](https://github.com/fuzhengwei/CodeGuide/wiki/Java%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%BD%BF%E7%94%A8)
-* [`扩展Kubernetes Scheduler`](https://github.com/fuzhengwei/CodeGuide/wiki/%E6%89%A9%E5%B1%95Kubernetes-Scheduler-By-%E6%B3%BD%E4%B8%9C)
-* [`java中几中代码块的对比`](https://github.com/fuzhengwei/CodeGuide/wiki/java%E4%B8%AD%E5%87%A0%E4%B8%AD%E4%BB%A3%E7%A0%81%E5%9D%97%E7%9A%84%E5%AF%B9%E6%AF%94)
-* [`这种场景你还写ifelse你跟孩子坐一桌去吧`](https://github.com/fuzhengwei/CodeGuide/wiki/2020-03-07-%E8%BF%99%E7%A7%8D%E5%9C%BA%E6%99%AF%E4%BD%A0%E8%BF%98%E5%86%99ifelse%E4%BD%A0%E8%B7%9F%E5%AD%A9%E5%AD%90%E5%9D%90%E4%B8%80%E6%A1%8C%E5%8E%BB%E5%90%A7)
 * [`梅森旋转算法`](https://github.com/fuzhengwei/CodeGuide/wiki/%E6%A2%85%E6%A3%AE%E6%97%8B%E8%BD%AC%E7%AE%97%E6%B3%95%EF%BC%88Mersenne-twister%EF%BC%89%E7%94%9F%E6%88%90%E4%BC%AA%E9%9A%8F%E6%9C%BA%E6%95%B0)
-* [`HotBlog`](https://github.com/fuzhengwei/CodeGuide/wiki/HotBlog)
-* [`Spring源码分析`](https://github.com/fuzhengwei/CodeGuide/wiki/%E8%BF%99%E5%87%A0%E7%AF%87%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90%E5%80%BC%E5%BE%97%E7%9C%8B%E4%B8%80%E4%B8%8B)
 * [`Github 搜索教程`](https://github.com/fuzhengwei/CodeGuide/wiki/Github-%E6%90%9C%E7%B4%A2%E6%95%99%E7%A8%8B)
-* [`java-concurrency`](http://tutorials.jenkov.com/java-concurrency/volatile.html)
-* [`让你彻底理解volatile`](https://github.com/fuzhengwei/CodeGuide/wiki/%E3%80%8A%E8%AE%A9%E4%BD%A0%E5%BD%BB%E5%BA%95%E7%90%86%E8%A7%A3volatile%E3%80%8BBy-%E4%BD%A0%E5%90%AC___)
-* [`科学上网SSR`](https://github.com/fuzhengwei/CodeGuide/wiki/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91SSR)
 
 **:kiss: 精选**
 
@@ -27,6 +17,7 @@
 **:calendar: 归档**
 
 - [`2020年04月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B404%E6%9C%88)
+- [`2020年05月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B405%E6%9C%88)
 
 **:ledger: 专栏**
 
