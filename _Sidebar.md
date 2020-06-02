@@ -2,6 +2,7 @@
 
 **:dragon_face: 头条**
 
+* [`重学 Java 设计模式：实战适配器模式`](https://github.com/fuzhengwei/CodeGuide/wiki/2020-06-02-%E9%87%8D%E5%AD%A6-Java-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%E3%80%8A%E9%80%82%E9%85%8D%E5%99%A8%E6%A8%A1%E5%BC%8F%E3%80%8B)
 * [`Java正则表达式使用`](https://github.com/fuzhengwei/CodeGuide/wiki/Java%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%BD%BF%E7%94%A8)
 * [`梅森旋转算法`](https://github.com/fuzhengwei/CodeGuide/wiki/%E6%A2%85%E6%A3%AE%E6%97%8B%E8%BD%AC%E7%AE%97%E6%B3%95%EF%BC%88Mersenne-twister%EF%BC%89%E7%94%9F%E6%88%90%E4%BC%AA%E9%9A%8F%E6%9C%BA%E6%95%B0)
 * [`Github 搜索教程`](https://github.com/fuzhengwei/CodeGuide/wiki/Github-%E6%90%9C%E7%B4%A2%E6%95%99%E7%A8%8B)
