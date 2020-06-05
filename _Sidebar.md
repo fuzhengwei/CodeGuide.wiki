@@ -2,7 +2,7 @@
 
 **:dragon_face: 头条**
 
-* [`粉丝留言板`](https://github.com/fuzhengwei/CodeGuide/issues/7)
+* [`重学 Java 设计模式：实战桥接模式`](https://bugstack.cn/itstack-demo-design/2020/06/04/%E9%87%8D%E5%AD%A6-Java-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F-%E5%AE%9E%E6%88%98%E6%A1%A5%E6%8E%A5%E6%A8%A1%E5%BC%8F.html)
 * [`重学 Java 设计模式：实战适配器模式`](https://github.com/fuzhengwei/CodeGuide/wiki/2020-06-02-%E9%87%8D%E5%AD%A6-Java-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%E3%80%8A%E9%80%82%E9%85%8D%E5%99%A8%E6%A8%A1%E5%BC%8F%E3%80%8B)
 * [`Java正则表达式使用`](https://github.com/fuzhengwei/CodeGuide/wiki/Java%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%BD%BF%E7%94%A8)
 * [`梅森旋转算法`](https://github.com/fuzhengwei/CodeGuide/wiki/%E6%A2%85%E6%A3%AE%E6%97%8B%E8%BD%AC%E7%AE%97%E6%B3%95%EF%BC%88Mersenne-twister%EF%BC%89%E7%94%9F%E6%88%90%E4%BC%AA%E9%9A%8F%E6%9C%BA%E6%95%B0)
@@ -10,7 +10,8 @@
 
 **:kiss: 精选**
 
-* [`小傅哥的《字节码编程》PDF`](http://book.bugstack.cn/#s/51Es_z_Q)
+* [`字节码编程PDF`](http://book.bugstack.cn/#s/51Es_z_Q)
+* [`铁杆粉丝留言板`](https://github.com/fuzhengwei/CodeGuide/issues/7)
 * [`值得一看的好书`](https://github.com/fuzhengwei/CodeGuide/wiki/%E5%80%BC%E5%BE%97%E4%B8%80%E7%9C%8B%E7%9A%84%E5%A5%BD%E4%B9%A6)
 * [`值得一看的博客`](https://github.com/fuzhengwei/CodeGuide/wiki/HotBlog)
 * [`谢飞机简历模板`](https://github.com/fuzhengwei/CodeGuide/wiki/%E8%B0%A2%E9%A3%9E%E6%9C%BA%E7%AE%80%E5%8E%86%E6%A8%A1%E6%9D%BF.md)
