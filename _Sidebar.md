@@ -3,6 +3,7 @@
 **:dragon_face: 头条**
 
 * [`小傅哥的《字节码编程》11万字PDF`](http://book.bugstack.cn/#s/51Es_z_Q)
+* [`实战迭代器模式「模拟公司组织架构树结构关系，深度迭代遍历人员信息输出场景」`](https://bugstack.cn/itstack-demo-design/2020/06/23/%E9%87%8D%E5%AD%A6-Java-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F-%E5%AE%9E%E6%88%98%E8%BF%AD%E4%BB%A3%E5%99%A8%E6%A8%A1%E5%BC%8F.html)
 * [`实战责任链模式「模拟618电商大促期间，项目上线流程多级负责人审批场景」`](https://bugstack.cn/itstack-demo-design/2020/06/18/%E9%87%8D%E5%AD%A6-Java-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F-%E5%AE%9E%E6%88%98%E8%B4%A3%E4%BB%BB%E9%93%BE%E6%A8%A1%E5%BC%8F.html)
 * [`实战外观模式`](https://bugstack.cn/itstack-demo-design/2020/06/11/%E9%87%8D%E5%AD%A6-Java-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F-%E5%AE%9E%E6%88%98%E5%A4%96%E8%A7%82%E6%A8%A1%E5%BC%8F.html)
 * [`Kubernetes的设计与架构`](https://github.com/fuzhengwei/CodeGuide/wiki/Kubernetes%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E6%9E%B6%E6%9E%84(%E7%BF%BB%E8%AF%91))
