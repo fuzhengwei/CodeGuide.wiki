@@ -49,7 +49,7 @@
 - [`Netty+JavaFx实战：仿桌面版微信聊天`](https://github.com/fuzhengwei/CodeGuide/wiki#walking-Netty仿桌面版微信聊天)
 - [`JDK1.8新特性41个案例讲解`](https://bugstack.cn/itstack-demo-any/2019/12/10/%E6%9C%89%E7%82%B9%E5%B9%B2%E8%B4%A7-Jdk1.8%E6%96%B0%E7%89%B9%E6%80%A7%E5%AE%9E%E6%88%98%E7%AF%87(41%E4%B8%AA%E6%A1%88%E4%BE%8B).html)
 - [`小傅哥的《字节码编程》专栏`](https://github.com/fuzhengwei/CodeGuide/wiki#bike-字节码编程专栏)
-- [`实战设计模式`](https://github.com/fuzhengwei/CodeGuide/wiki#school_satchel-实战设计模式)
+- [`重学设计模式「真实场景实战」`](https://github.com/fuzhengwei/CodeGuide/wiki#school_satchel-实战设计模式)
 
 ### **[:rose: 转载分享](https://github.com/fuzhengwei/CodeGuide/wiki#转载分享)**
 ### **[:love_letter: 与我联系](https://github.com/fuzhengwei/CodeGuide/wiki#与我联系)**
