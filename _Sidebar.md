@@ -2,7 +2,7 @@
 
 **:dragon_face: 头条**
 
-* [`小傅哥的《重学 Java 设计模式》`](http://book.bugstack.cn/#s/6AneBuNA)
+* [`小傅哥的《重学 Java 设计模式》`](http://book.bugstack.cn/#s/6AneBuNA) - 新鲜出炉，50天打造，18万字
 * [`小傅哥的《字节码编程》11万字PDF`](http://book.bugstack.cn/#s/51Es_z_Q)
 * [`Java正则表达式使用`](https://github.com/fuzhengwei/CodeGuide/wiki/Java%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%BD%BF%E7%94%A8)
 * [`梅森旋转算法`](https://github.com/fuzhengwei/CodeGuide/wiki/%E6%A2%85%E6%A3%AE%E6%97%8B%E8%BD%AC%E7%AE%97%E6%B3%95%EF%BC%88Mersenne-twister%EF%BC%89%E7%94%9F%E6%88%90%E4%BC%AA%E9%9A%8F%E6%9C%BA%E6%95%B0)
