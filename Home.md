@@ -313,7 +313,7 @@
 
 ---
 
-<img src="https://bugstack.cn/assets/images/tip.jpg" style="border-radius:5px" width="50px">
+<img src="https://bugstack.cn/assets/images/tip.jpg?x-oss-process=style/may" width="180" height="180"/>
 
 **:gift_heart: 感谢大家对我资金的赞赏**
 
