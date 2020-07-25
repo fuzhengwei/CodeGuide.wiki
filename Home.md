@@ -313,12 +313,13 @@
 
 ---
 
-![](https://bugstack.cn/assets/images/tip.jpg)
+<img src="https://bugstack.cn/assets/images/tip.jpg" style="border-radius:5px" width="50px">
 
 **:gift_heart: 感谢大家对我资金的赞赏**
 
 | 时间       | 小伙伴     | 赞赏金额 |
 | ---------- | ---------- | -------- |
+| 2020-07-25 | fun  | 10.00元 |
 | 2020-06-16 | 贾学兵     | 5.00元 |
 | 2020-06-11 | 刘洪泽     | 6.66元 |
 | 2020-06-05 | [时光之刃](https://github.com/996546860) |   5元   |
