@@ -313,6 +313,8 @@
 
 ---
 
+![](https://bugstack.cn/assets/images/tip.jpg)
+
 **:gift_heart: 感谢大家对我资金的赞赏**
 
 | 时间       | 小伙伴     | 赞赏金额 |
