@@ -2,6 +2,7 @@
 
 **:dragon_face: 头条**
 
+* [`打卡未来的5年-10年`](https://github.com/fuzhengwei/CodeGuide/issues/111)
 * [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
 * [`小傅哥的《字节码编程》11万字PDF`](http://book.bugstack.cn/#s/51Es_z_Q)
 * [`Java正则表达式使用`](https://github.com/fuzhengwei/CodeGuide/wiki/Java%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%BD%BF%E7%94%A8)
