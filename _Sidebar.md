@@ -4,6 +4,7 @@
 
 * [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
 ---
+* [ThreadLocal 你要这么问，我就挂了！](https://bugstack.cn/interview/2020/09/23/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC12%E7%AF%87-%E9%9D%A2%E8%AF%95%E5%AE%98-ThreadLocal-%E4%BD%A0%E8%A6%81%E8%BF%99%E4%B9%88%E9%97%AE-%E6%88%91%E5%B0%B1%E6%8C%82%E4%BA%86.html)
 * [程序员该造轮子吗，造轮子能升职加薪吗？](https://bugstack.cn/itstack-code-life/2020/09/20/%E7%A8%8B%E5%BA%8F%E5%91%98%E8%AF%A5%E9%80%A0%E8%BD%AE%E5%AD%90%E5%90%97-%E9%80%A0%E8%BD%AE%E5%AD%90%E8%83%BD%E5%8D%87%E8%81%8C%E5%8A%A0%E8%96%AA%E5%90%97.html)
 * [一次代码评审，差点过不了试用期！](https://bugstack.cn/itstack-demo-any/2020/09/14/%E4%B8%80%E6%AC%A1%E4%BB%A3%E7%A0%81%E8%AF%84%E5%AE%A1-%E5%B7%AE%E7%82%B9%E8%BF%87%E4%B8%8D%E4%BA%86%E8%AF%95%E7%94%A8%E6%9C%9F.html)
 * [StringBuilder 比 String 快？空嘴白牙的，证据呢！](https://bugstack.cn/interview/2020/09/17/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC11%E7%AF%87-StringBuilder-%E6%AF%94-String-%E5%BF%AB-%E7%A9%BA%E5%98%B4%E7%99%BD%E7%89%99%E7%9A%84-%E8%AF%81%E6%8D%AE%E5%91%A2.html)
