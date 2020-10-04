@@ -3,6 +3,7 @@
 **:dragon_face: 头条**
 
 * [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
+* [`小傅哥的《Java面经手册》`- 国庆假期出炉，深入学习Java核心知识 **PDF下载**](http://book.bugstack.cn/#s/51Es_z_Q)
 ---
 * [PPT画成这样，述职答辩还能过吗？](https://bugstack.cn/itstack-code-life/2020/09/27/PPT%E7%94%BB%E6%88%90%E8%BF%99%E6%A0%B7-%E8%BF%B0%E8%81%8C%E7%AD%94%E8%BE%A9%E8%BF%98%E8%83%BD%E8%BF%87%E5%90%97.html)
 * [ThreadLocal 你要这么问，我就挂了！](https://bugstack.cn/interview/2020/09/23/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC12%E7%AF%87-%E9%9D%A2%E8%AF%95%E5%AE%98-ThreadLocal-%E4%BD%A0%E8%A6%81%E8%BF%99%E4%B9%88%E9%97%AE-%E6%88%91%E5%B0%B1%E6%8C%82%E4%BA%86.html)
