@@ -45,7 +45,7 @@
 **如果**，以上某些资源不能下载获取，可以添加作者：小傅哥，微信(fustack)
 
 <div align="center">
-    <a href="https://bugstack.cn" style="text-decoration:none"><img src="https://bugstack.cn/assets/images/2020/all-5-01.png"></a>
+    <a href="https://bugstack.cn" style="text-decoration:none"><img src="https://github.com/fuzhengwei/CodeGuide/blob/master/docs/assets/img/stack.png?raw=true"></a>
 </div>
 
 ## :sound: Netty4专题
