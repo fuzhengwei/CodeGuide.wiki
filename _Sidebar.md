@@ -5,6 +5,7 @@
 * [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
 * [`小傅哥的《Java面经手册》`- 国庆假期出炉，深入学习Java核心知识 **PDF下载**](http://book.bugstack.cn/#s/51Es_z_Q)
 ---
+* [今天你写博客了吗？](https://bugstack.cn/itstack-code-life/2020/10/25/%E4%BB%8A%E5%A4%A9%E4%BD%A0%E5%86%99%E5%8D%9A%E5%AE%A2%E4%BA%86%E5%90%97.html)
 * [UML类图还不懂？来看看这版乡村爱情类图，一把学会！](https://bugstack.cn/itstack-code-life/2020/10/18/UML%E7%B1%BB%E5%9B%BE%E8%BF%98%E4%B8%8D%E6%87%82-%E6%9D%A5%E7%9C%8B%E7%9C%8B%E8%BF%99%E7%89%88%E4%B9%A1%E6%9D%91%E7%88%B1%E6%83%85%E7%B1%BB%E5%9B%BE-%E4%B8%80%E6%8A%8A%E5%AD%A6%E4%BC%9A.html)
 * [为了省钱，我用1天时间把PHP学了！](https://bugstack.cn/itstack-code-life/2020/10/11/%E4%B8%BA%E4%BA%86%E7%9C%81%E9%92%B1-%E6%88%91%E7%94%A81%E5%A4%A9%E6%97%B6%E9%97%B4%E6%8A%8APHP%E5%AD%A6%E4%BA%86.html)
 * [让人怪不好意思的，粉丝破万，用了1年！](https://bugstack.cn/itstack-code-life/2020/10/09/%E8%AE%A9%E4%BA%BA%E6%80%AA%E4%B8%8D%E5%A5%BD%E6%84%8F%E6%80%9D%E7%9A%84-%E7%B2%89%E4%B8%9D%E7%A0%B4%E4%B8%87-%E7%94%A8%E4%BA%861%E5%B9%B4.html)
