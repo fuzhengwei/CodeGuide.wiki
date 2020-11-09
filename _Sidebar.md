@@ -5,6 +5,7 @@
 * [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
 * [`小傅哥的《Java面经手册》`- 国庆假期出炉，深入学习Java核心知识 **PDF下载**](http://book.bugstack.cn/#s/51Es_z_Q)
 ---
+* [大厂程序员必备的浏览器书签，我帮你整理好了](https://bugstack.cn/itstack-code-life/2020/11/08/%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E8%83%BD%E5%8A%9B-%E5%86%B3%E5%AE%9A%E4%BD%A0%E6%98%AF%E5%90%A6%E4%BC%9A%E5%AD%A6%E4%B9%A0.html)
 * [刚毕业不久，接私活赚了2万块！](https://bugstack.cn/itstack-code-life/2020/11/01/%E5%88%9A%E6%AF%95%E4%B8%9A%E4%B8%8D%E4%B9%85-%E6%8E%A5%E7%A7%81%E6%B4%BB%E8%B5%9A%E4%BA%862%E4%B8%87%E5%9D%97.html)
 * [码农会锁，synchronized 解毒](https://bugstack.cn/interview/2020/10/28/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC15%E7%AF%87-%E7%A0%81%E5%86%9C%E4%BC%9A%E9%94%81-synchronized-%E8%A7%A3%E6%AF%92-%E5%89%96%E6%9E%90%E6%BA%90%E7%A0%81%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90.html)
 * [今天你写博客了吗？](https://bugstack.cn/itstack-code-life/2020/10/25/%E4%BB%8A%E5%A4%A9%E4%BD%A0%E5%86%99%E5%8D%9A%E5%AE%A2%E4%BA%86%E5%90%97.html)
