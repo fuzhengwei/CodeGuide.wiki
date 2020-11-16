@@ -40,7 +40,7 @@
 |   17  |   :bike:    |   [`小傅哥的《字节码编程》专栏`](#bike-字节码编程专栏)   |   [itstack-demo-bytecode](https://github.com/fuzhengwei/itstack-demo-bytecode)    |
 | 18    |   :school_satchel: | [`重学Java设计模式「真实场景实战」`](#school_satchel-实战设计模式) | [itstack-demo-design](https://github.com/fuzhengwei/itstack-demo-design) |
 | 19 | :bookmark_tabs: | [`面经手册`](#bookmark_tabs-面经手册) | [interview](https://github.com/fuzhengwei/interview) |
-|   20  |   :racehorse:    |   [`码场故事`](#ferris_wheel-其他文章)  |   [CodeGuide](https://github.com/fuzhengwei/CodeGuide/tree/master/src)    |
+|   20  |   :racehorse:    |   [`码场故事`](#racehorse-其他文章)  |   [CodeGuide](https://github.com/fuzhengwei/CodeGuide/tree/master/src)    |
 
 **如果**，以上某些资源不能下载获取，可以添加作者：小傅哥，微信(fustack)
 
@@ -291,7 +291,7 @@
 ## :racehorse: 码场故事
 
 - [BATJTMD，大厂招聘，都招什么样Java程序员？](https://bugstack.cn/itstack-code-life/2020/11/15/BATJTMD-大厂招聘-都招什么样Java程序员.html)
-- 2020-11-08[一个简单的能力，决定你是否会学习！](https://bugstack.cn/itstack-code-life/2020/11/08/一个简单的能力-决定你是否会学习.html)
+- [一个简单的能力，决定你是否会学习！](https://bugstack.cn/itstack-code-life/2020/11/08/一个简单的能力-决定你是否会学习.html)
 - [刚毕业不久，接私活赚了2万块！](https://bugstack.cn/itstack-code-life/2020/11/01/刚毕业不久-接私活赚了2万块.html)
 - [今天你写博客了吗？](https://bugstack.cn/itstack-code-life/2020/10/25/今天你写博客了吗.html)
 - [UML类图还不懂？来看看这版乡村爱情类图，一把学会！](https://bugstack.cn/itstack-code-life/2020/10/18/UML类图还不懂-来看看这版乡村爱情类图-一把学会.html)
@@ -362,6 +362,7 @@
 
 | 时间       | 小伙伴     | 赞赏金额 |
 | ---------- | ---------- | -------- |
+| 2020-11-16 | wuyou | 5.00元 |
 | 2020-11-05 | 刘荣清 | 10.00元 |
 | 2020-09-21 | 军 | 10.00元 |
 | 2020-09-16 | 冰水之畔 | 20.00元 |
