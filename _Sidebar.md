@@ -5,6 +5,7 @@
 * [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
 * [`小傅哥的《Java面经手册》`- 国庆假期出炉，深入学习Java核心知识 **PDF下载**](http://book.bugstack.cn/#s/51Es_z_Q)
 ---
+* [AQS 共享锁，Semaphore、CountDownLatch](https://bugstack.cn/interview/2020/11/18/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC18%E7%AF%87-AQS-%E5%85%B1%E4%BA%AB%E9%94%81-Semaphore-CountDownLatch-%E5%90%AC%E8%AF%B4%E6%95%B0%E6%8D%AE%E5%BA%93%E8%BF%9E%E6%8E%A5%E6%B1%A0%E5%8F%AF%E4%BB%A5%E7%94%A8%E5%88%B0.html)
 * [BATJTMD，大厂招聘，都招什么样Java程序员？](https://bugstack.cn/itstack-code-life/2020/11/15/BATJTMD-%E5%A4%A7%E5%8E%82%E6%8B%9B%E8%81%98-%E9%83%BD%E6%8B%9B%E4%BB%80%E4%B9%88%E6%A0%B7Java%E7%A8%8B%E5%BA%8F%E5%91%98.html)
 * [ReentrantLock之AQS原理分析和实践使用](https://bugstack.cn/interview/2020/11/11/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC17%E7%AF%87-%E7%A0%81%E5%86%9C%E4%BC%9A%E9%94%81-ReentrantLock%E4%B9%8BAQS%E5%8E%9F%E7%90%86%E5%88%86%E6%9E%90%E5%92%8C%E5%AE%9E%E8%B7%B5%E4%BD%BF%E7%94%A8.html)
 * [大厂程序员必备的浏览器书签，我帮你整理好了](https://bugstack.cn/itstack-code-life/2020/11/08/%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E8%83%BD%E5%8A%9B-%E5%86%B3%E5%AE%9A%E4%BD%A0%E6%98%AF%E5%90%A6%E4%BC%9A%E5%AD%A6%E4%B9%A0.html)
