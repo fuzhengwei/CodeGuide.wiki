@@ -5,6 +5,7 @@
 * [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
 * [`小傅哥的《Java面经手册》`- 国庆假期出炉，深入学习Java核心知识 **PDF下载**](http://book.bugstack.cn/#s/51Es_z_Q)
 ---
+* [线程池的介绍和使用，以及基于jvmti设计非入侵监控](https://bugstack.cn/interview/2020/12/16/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC22%E7%AF%87-%E7%BA%BF%E7%A8%8B%E6%B1%A0%E7%9A%84%E4%BB%8B%E7%BB%8D%E5%92%8C%E4%BD%BF%E7%94%A8-%E4%BB%A5%E5%8F%8A%E5%9F%BA%E4%BA%8Ejvmti%E8%AE%BE%E8%AE%A1%E9%9D%9E%E5%85%A5%E4%BE%B5%E7%9B%91%E6%8E%A7.html)
 * [码德需求，这不就是产品给我留的数学作业！](https://bugstack.cn/itstack-code-life/2020/12/13/%E7%A0%81%E5%BE%B7%E9%9C%80%E6%B1%82-%E8%BF%99%E4%B8%8D%E5%B0%B1%E6%98%AF%E4%BA%A7%E5%93%81%E7%BB%99%E6%88%91%E7%95%99%E7%9A%84%E6%95%B0%E5%AD%A6%E4%BD%9C%E4%B8%9A.html)
 * [手写线程池，对照学习ThreadPoolExecutor线程池实现原理！](https://bugstack.cn/interview/2020/12/09/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC21%E7%AF%87-%E6%89%8B%E5%86%99%E7%BA%BF%E7%A8%8B%E6%B1%A0-%E5%AF%B9%E7%85%A7%E5%AD%A6%E4%B9%A0ThreadPoolExecutor%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86.html)
 * [90%的程序员，都没用过多线程和锁，怎么成为架构师？](https://bugstack.cn/itstack-code-life/2020/12/06/90-%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98-%E9%83%BD%E6%B2%A1%E7%94%A8%E8%BF%87%E5%A4%9A%E7%BA%BF%E7%A8%8B%E5%92%8C%E9%94%81-%E6%80%8E%E4%B9%88%E6%88%90%E4%B8%BA%E6%9E%B6%E6%9E%84%E5%B8%88.html)
