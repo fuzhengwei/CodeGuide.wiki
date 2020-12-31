@@ -293,7 +293,7 @@
 - [`面经手册 · 第21篇《手写线程池，对照学习ThreadPoolExecutor线程池实现原理！》`](https://bugstack.cn/interview/2020/12/09/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC21%E7%AF%87-%E6%89%8B%E5%86%99%E7%BA%BF%E7%A8%8B%E6%B1%A0-%E5%AF%B9%E7%85%A7%E5%AD%A6%E4%B9%A0ThreadPoolExecutor%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86.html)
 - [`面经手册 · 第22篇《线程池的介绍和使用，以及基于jvmti设计非入侵监控》`](https://bugstack.cn/interview/2020/12/16/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC22%E7%AF%87-%E7%BA%BF%E7%A8%8B%E6%B1%A0%E7%9A%84%E4%BB%8B%E7%BB%8D%E5%92%8C%E4%BD%BF%E7%94%A8-%E4%BB%A5%E5%8F%8A%E5%9F%BA%E4%BA%8Ejvmti%E8%AE%BE%E8%AE%A1%E9%9D%9E%E5%85%A5%E4%BE%B5%E7%9B%91%E6%8E%A7.html)
 - [`面经手册 · 第23篇《JDK、JRE、JVM，是什么关系？》`](https://bugstack.cn/interview/2020/12/23/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC23%E7%AF%87-JDK-JRE-JVM-%E6%98%AF%E4%BB%80%E4%B9%88%E5%85%B3%E7%B3%BB.html)
-- [`面经手册 · 第24篇《面经手册 · 第24篇《为了搞清楚类加载，竟然手撸JVM！》`](https://bugstack.cn/interview/2020/12/30/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC24%E7%AF%87-%E4%B8%BA%E4%BA%86%E6%90%9E%E6%B8%85%E6%A5%9A%E7%B1%BB%E5%8A%A0%E8%BD%BD-%E7%AB%9F%E7%84%B6%E6%89%8B%E6%92%B8JVM.html)
+- [`面经手册 · 第24篇《为了搞清楚类加载，竟然手撸JVM！》`](https://bugstack.cn/interview/2020/12/30/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC24%E7%AF%87-%E4%B8%BA%E4%BA%86%E6%90%9E%E6%B8%85%E6%A5%9A%E7%B1%BB%E5%8A%A0%E8%BD%BD-%E7%AB%9F%E7%84%B6%E6%89%8B%E6%92%B8JVM.html)
 
 ## :racehorse: 码场故事
 
