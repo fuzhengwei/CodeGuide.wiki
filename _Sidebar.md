@@ -5,6 +5,7 @@
 * [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
 * [`小傅哥的《Java面经手册》`- 国庆假期出炉，深入学习Java核心知识 **PDF下载**](http://book.bugstack.cn/#s/51Es_z_Q)
 ---
+* [JVM内存模型总结，有各版本JDK对比、有元空间OOM监控案例、有Java版虚拟机，综合实践上手！`](https://bugstack.cn/interview/2021/01/06/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC25%E7%AF%87-JVM%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B%E6%80%BB%E7%BB%93-%E6%9C%89%E5%90%84%E7%89%88%E6%9C%ACJDK%E5%AF%B9%E6%AF%94-%E6%9C%89%E5%85%83%E7%A9%BA%E9%97%B4OOM%E7%9B%91%E6%8E%A7%E6%A1%88%E4%BE%8B-%E6%9C%89Java%E7%89%88%E8%99%9A%E6%8B%9F%E6%9C%BA-%E7%BB%BC%E5%90%88%E5%AD%A6%E4%B9%A0%E6%9B%B4%E5%AE%B9%E6%98%93.html)
 * [谁说明天上线，这货压根不知道开发流程！](https://bugstack.cn/itstack-code-life/2021/01/03/%E8%B0%81%E8%AF%B4%E6%98%8E%E5%A4%A9%E4%B8%8A%E7%BA%BF-%E8%BF%99%E8%B4%A7%E5%8E%8B%E6%A0%B9%E4%B8%8D%E7%9F%A5%E9%81%93%E5%BC%80%E5%8F%91%E6%B5%81%E7%A8%8B.html)
 * [为了搞清楚类加载，竟然手撸JVM！](https://bugstack.cn/interview/2020/12/30/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC24%E7%AF%87-%E4%B8%BA%E4%BA%86%E6%90%9E%E6%B8%85%E6%A5%9A%E7%B1%BB%E5%8A%A0%E8%BD%BD-%E7%AB%9F%E7%84%B6%E6%89%8B%E6%92%B8JVM.html)
 * [2020总结 | 作为技术号主的一年！](https://bugstack.cn/itstack-code-life/2020/12/27/2020%E6%80%BB%E7%BB%93-%E4%BD%9C%E4%B8%BA%E6%8A%80%E6%9C%AF%E5%8F%B7%E4%B8%BB%E7%9A%84%E4%B8%80%E5%B9%B4.html)
@@ -18,61 +19,4 @@
 * [Thread 线程，状态转换、方法使用、原理分析](https://bugstack.cn/interview/2020/12/02/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC20%E7%AF%87-Thread-%E7%BA%BF%E7%A8%8B-%E7%8A%B6%E6%80%81%E8%BD%AC%E6%8D%A2-%E6%96%B9%E6%B3%95%E4%BD%BF%E7%94%A8-%E5%8E%9F%E7%90%86%E5%88%86%E6%9E%90.html)
 * [Thread.start() ，它是怎么让线程启动的呢？](https://bugstack.cn/interview/2020/11/25/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC19%E7%AF%87-Thread.start()-%E5%AE%83%E6%98%AF%E6%80%8E%E4%B9%88%E8%AE%A9%E7%BA%BF%E7%A8%8B%E5%90%AF%E5%8A%A8%E7%9A%84%E5%91%A2.html)
 * [鹿鼎记 · 韦小宝，丽春院恶搞版多线程学习！](https://bugstack.cn/itstack-code-life/2020/11/22/%E9%B9%BF%E9%BC%8E%E8%AE%B0-%E9%9F%A6%E5%B0%8F%E5%AE%9D-%E4%B8%BD%E6%98%A5%E9%99%A2-%E5%A4%A9%E5%9C%B0%E4%BC%9A-%E5%85%A5%E7%9A%87%E5%AE%AB%E7%AD%89%E4%BA%94%E4%B8%AA%E5%9C%BA%E6%99%AF-%E6%90%AD%E9%85%8D%E4%B8%8D%E5%90%8C%E5%89%A7%E6%83%85%E8%AE%B2%E8%A7%A3%E5%A4%9A%E7%BA%BF%E7%A8%8B%E5%92%8C%E9%94%81-%E7%9C%9F%E9%A6%99.html)
-* [BATJTMD，大厂招聘，都招什么样Java程序员？](https://bugstack.cn/itstack-code-life/2020/11/15/BATJTMD-%E5%A4%A7%E5%8E%82%E6%8B%9B%E8%81%98-%E9%83%BD%E6%8B%9B%E4%BB%80%E4%B9%88%E6%A0%B7Java%E7%A8%8B%E5%BA%8F%E5%91%98.html)
-* [ReentrantLock之AQS原理分析和实践使用](https://bugstack.cn/interview/2020/11/11/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC17%E7%AF%87-%E7%A0%81%E5%86%9C%E4%BC%9A%E9%94%81-ReentrantLock%E4%B9%8BAQS%E5%8E%9F%E7%90%86%E5%88%86%E6%9E%90%E5%92%8C%E5%AE%9E%E8%B7%B5%E4%BD%BF%E7%94%A8.html)
-* [刚毕业不久，接私活赚了2万块！](https://bugstack.cn/itstack-code-life/2020/11/01/%E5%88%9A%E6%AF%95%E4%B8%9A%E4%B8%8D%E4%B9%85-%E6%8E%A5%E7%A7%81%E6%B4%BB%E8%B5%9A%E4%BA%862%E4%B8%87%E5%9D%97.html)
-* [碎片化的学习需要整理、沉淀，记录到博客是最好的方式！](https://bugstack.cn/itstack-code-life/2020/10/25/%E4%BB%8A%E5%A4%A9%E4%BD%A0%E5%86%99%E5%8D%9A%E5%AE%A2%E4%BA%86%E5%90%97.html)
-* [让人怪不好意思的，粉丝破万，用了1年！](https://bugstack.cn/itstack-code-life/2020/10/09/%E8%AE%A9%E4%BA%BA%E6%80%AA%E4%B8%8D%E5%A5%BD%E6%84%8F%E6%80%9D%E7%9A%84-%E7%B2%89%E4%B8%9D%E7%A0%B4%E4%B8%87-%E7%94%A8%E4%BA%861%E5%B9%B4.html)
-* [ThreadLocal 你要这么问，我就挂了！](https://bugstack.cn/interview/2020/09/23/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC12%E7%AF%87-%E9%9D%A2%E8%AF%95%E5%AE%98-ThreadLocal-%E4%BD%A0%E8%A6%81%E8%BF%99%E4%B9%88%E9%97%AE-%E6%88%91%E5%B0%B1%E6%8C%82%E4%BA%86.html)
-* [程序员该造轮子吗，造轮子能升职加薪吗？](https://bugstack.cn/itstack-code-life/2020/09/20/%E7%A8%8B%E5%BA%8F%E5%91%98%E8%AF%A5%E9%80%A0%E8%BD%AE%E5%AD%90%E5%90%97-%E9%80%A0%E8%BD%AE%E5%AD%90%E8%83%BD%E5%8D%87%E8%81%8C%E5%8A%A0%E8%96%AA%E5%90%97.html)
-* [一次代码评审，差点过不了试用期！](https://bugstack.cn/itstack-demo-any/2020/09/14/%E4%B8%80%E6%AC%A1%E4%BB%A3%E7%A0%81%E8%AF%84%E5%AE%A1-%E5%B7%AE%E7%82%B9%E8%BF%87%E4%B8%8D%E4%BA%86%E8%AF%95%E7%94%A8%E6%9C%9F.html)
-* [握草，你竟然在代码里下毒！](https://bugstack.cn/itstack-demo-any/2020/09/06/%E6%8F%A1%E8%8D%89-%E4%BD%A0%E7%AB%9F%E7%84%B6%E5%9C%A8%E4%BB%A3%E7%A0%81%E9%87%8C%E4%B8%8B%E6%AF%92.html)
-* [面试官都问我啥](https://bugstack.cn/interview/2020/07/28/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E5%BC%80%E7%AF%87-%E9%9D%A2%E8%AF%95%E5%AE%98%E9%83%BD%E9%97%AE%E6%88%91%E5%95%A5.html)
-* [HashMap核心知识，扰动函数、负载因子、扩容链表拆分，深度学习](https://bugstack.cn/interview/2020/08/07/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC3%E7%AF%87-HashMap%E6%A0%B8%E5%BF%83%E7%9F%A5%E8%AF%86-%E6%89%B0%E5%8A%A8%E5%87%BD%E6%95%B0-%E8%B4%9F%E8%BD%BD%E5%9B%A0%E5%AD%90-%E6%89%A9%E5%AE%B9%E9%93%BE%E8%A1%A8%E6%8B%86%E5%88%86-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0.html)
-* [👍Github 搜索教程](https://github.com/fuzhengwei/CodeGuide/wiki/Github-%E6%90%9C%E7%B4%A2%E6%95%99%E7%A8%8B)
-
-**:kiss: 精选**
-
-* [`值得一看的好书✨✨✨`](https://github.com/fuzhengwei/CodeGuide/wiki/%E5%80%BC%E5%BE%97%E4%B8%80%E7%9C%8B%E7%9A%84%E5%A5%BD%E4%B9%A6)
-* [`值得一看的博客`](https://github.com/fuzhengwei/CodeGuide/wiki/HotBlog)
-* [`谢飞机简历模板`](https://github.com/fuzhengwei/CodeGuide/wiki/%E8%B0%A2%E9%A3%9E%E6%9C%BA%E7%AE%80%E5%8E%86%E6%A8%A1%E6%9D%BF.md)
-* [`程序员们的愿望`:monkey_face:](https://github.com/fuzhengwei/CodeGuide/issues/111)
-
-**:calendar: 归档**
-
-- [`2020年12月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B412%E6%9C%88)
-- [`2020年11月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B411%E6%9C%88)
-- [`2020年10月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B410%E6%9C%88)
-- [`2020年09月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B409%E6%9C%88)
-- [`2020年08月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B408%E6%9C%88)
-- [`2020年07月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B407%E6%9C%88)
-- [`2020年06月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B406%E6%9C%88)
-- [`2020年05月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B405%E6%9C%88)
-- [`2020年04月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020%E5%B9%B404%E6%9C%88)
-
-**:books: 目录**
-
-- [`Netty4.x专题`](https://github.com/fuzhengwei/CodeGuide/wiki#sound-Netty4专题) 
-- [`手写RPC框架`](https://github.com/fuzhengwei/CodeGuide/wiki#electric_plug-手写RPC框架)
-- [`用Java实现JVM`](https://github.com/fuzhengwei/CodeGuide/wiki#computer-用Java实现JVM)
-- [`基于JavaAgent的全链路监控`](https://github.com/fuzhengwei/CodeGuide/wiki#ghost-基于JavaAgent的全链路监控)
-- [`iot-gateway网关案例`](https://github.com/fuzhengwei/CodeGuide/wiki#shower-iot-gateway网关案例)
-- [`DDD领域驱动设计落地`](https://github.com/fuzhengwei/CodeGuide/wiki#triangular_ruler-DDD领域驱动设计落地)
-- [`SpringCloud入门案例`](https://github.com/fuzhengwei/CodeGuide/wiki#outbox_tray-SpringCloud入门案例)
-- [`微信公众号开发`](https://github.com/fuzhengwei/CodeGuide/wiki#performing_arts-微信公众号开发)
-- [`SpringBoot中间件开发`](https://github.com/fuzhengwei/CodeGuide/wiki#nut_and_bolt-SpringBoot中间件开发)
-- [`服务框架搭建`](https://github.com/fuzhengwei/CodeGuide/wiki#art-服务框架搭建)
-- [`源码分析(Spring、Mybatis、Schedule)`](https://github.com/fuzhengwei/CodeGuide/wiki#flashlight-源码分析)  
-- [`Drools规则引擎`](https://github.com/fuzhengwei/CodeGuide/wiki#airplane-Drools规则引擎)
-- [`ASM字节码编程`](https://github.com/fuzhengwei/CodeGuide/wiki#tractor-ASM字节码编程) 
-- [`我的大学四年到毕业工作5年的学习资源和面试汇总`](https://github.com/fuzhengwei/CodeGuide/wiki#paw_prints-我的大学四年到毕业工作5年的学习路线资源和面试汇总)
-- [`Netty+JavaFx实战：仿桌面版微信聊天`](https://github.com/fuzhengwei/CodeGuide/wiki#walking-Netty仿桌面版微信聊天)
-- [`JDK1.8新特性41个案例讲解`](https://bugstack.cn/itstack-demo-any/2019/12/10/%E6%9C%89%E7%82%B9%E5%B9%B2%E8%B4%A7-Jdk1.8%E6%96%B0%E7%89%B9%E6%80%A7%E5%AE%9E%E6%88%98%E7%AF%87(41%E4%B8%AA%E6%A1%88%E4%BE%8B).html)
-- [`小傅哥的《字节码编程》专栏`](https://github.com/fuzhengwei/CodeGuide/wiki#bike-字节码编程专栏)
-- [`重学 Java 设计模式`](https://github.com/fuzhengwei/CodeGuide/wiki#school_satchel-实战设计模式)
-- [`面经手册`](https://github.com/fuzhengwei/CodeGuide/wiki#bookmark_tabs-%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C)
-
-### **[:rose: 转载分享](https://github.com/fuzhengwei/CodeGuide/wiki#转载分享)**
-### **[:love_letter: 与我联系](https://github.com/fuzhengwei/CodeGuide/wiki#与我联系)**
-### **[:ear_of_rice: 参与贡献](https://github.com/fuzhengwei/CodeGuide/wiki#参与贡献)**
-### **[:bowtie: 致谢](https://github.com/fuzhengwei/CodeGuide/wiki#致谢)**
+* [BATJTMD，大厂招聘，都招什么样Java程序员？](https://bugstack.cn/i
