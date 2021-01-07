@@ -3,7 +3,7 @@
 **:dragon_face: 头条**
 
 * [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
-* [`小傅哥的《Java面经手册》`- 国庆假期出炉，深入学习Java核心知识 **PDF下载**](http://book.bugstack.cn/#s/51Es_z_Q)
+* [`小傅哥的《Java面经手册》`- 国庆假期出炉，深入学习Java核心知识 **PDF下载**](http://book.bugstack.cn/#s/6Rhwf6WA)
 ---
 * [JVM内存模型总结，有各版本JDK对比、有元空间OOM监控案例、有Java版虚拟机，综合实践上手！`](https://bugstack.cn/interview/2021/01/06/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC25%E7%AF%87-JVM%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B%E6%80%BB%E7%BB%93-%E6%9C%89%E5%90%84%E7%89%88%E6%9C%ACJDK%E5%AF%B9%E6%AF%94-%E6%9C%89%E5%85%83%E7%A9%BA%E9%97%B4OOM%E7%9B%91%E6%8E%A7%E6%A1%88%E4%BE%8B-%E6%9C%89Java%E7%89%88%E8%99%9A%E6%8B%9F%E6%9C%BA-%E7%BB%BC%E5%90%88%E5%AD%A6%E4%B9%A0%E6%9B%B4%E5%AE%B9%E6%98%93.html)
 * [谁说明天上线，这货压根不知道开发流程！](https://bugstack.cn/itstack-code-life/2021/01/03/%E8%B0%81%E8%AF%B4%E6%98%8E%E5%A4%A9%E4%B8%8A%E7%BA%BF-%E8%BF%99%E8%B4%A7%E5%8E%8B%E6%A0%B9%E4%B8%8D%E7%9F%A5%E9%81%93%E5%BC%80%E5%8F%91%E6%B5%81%E7%A8%8B.html)
