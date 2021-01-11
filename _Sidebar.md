@@ -7,6 +7,7 @@
 
 ------
 
+- [互联网大厂，常见研发线上事故总结！](https://bugstack.cn/itstack-code-life/2021/01/10/%E6%8F%A1%E8%8D%89-%E8%BF%99%E4%BA%9B%E7%A0%94%E5%8F%91%E4%BA%8B%E6%95%8530-%E6%88%91%E9%83%BD%E5%B9%B2%E8%BF%87.html)
 - [谁说明天上线，这货压根不知道开发流程！](https://bugstack.cn/itstack-code-life/2021/01/03/谁说明天上线-这货压根不知道开发流程.html)
 - [为了搞清楚类加载，竟然手撸JVM！](https://bugstack.cn/interview/2020/12/30/面经手册-第24篇-为了搞清楚类加载-竟然手撸JVM.html)
 - [2020总结 | 作为技术号主的一年！](https://bugstack.cn/itstack-code-life/2020/12/27/2020总结-作为技术号主的一年.html)
