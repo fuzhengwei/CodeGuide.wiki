@@ -4,6 +4,7 @@
 
 - [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
 - [`⭐小傅哥的《Java 面经手册》`- 全书5章29节，417页11.5万字，完稿&发版！ **PDF下载**](https://download.csdn.net/download/Yao__Shun__Yu/14932325?spm=1001.2014.3001.5501)
+- [`🌈小傅哥的《SpringBoot 中间件设计和开发》`](https://juejin.cn/book/6940996508632219689)
 
 ------
 - [刚火了的中台转头就拆，一大波公司放不下又拿不起来！](https://bugstack.cn/framework/2021/03/24/%E5%88%9A%E7%81%AB%E4%BA%86%E7%9A%84%E4%B8%AD%E5%8F%B0%E8%BD%AC%E5%A4%B4%E5%B0%B1%E6%8B%86-%E4%B8%80%E5%A4%A7%E6%B3%A2%E5%85%AC%E5%8F%B8%E6%94%BE%E4%B8%8D%E4%B8%8B%E5%8F%88%E6%8B%BF%E4%B8%8D%E8%B5%B7%E6%9D%A5.html)
