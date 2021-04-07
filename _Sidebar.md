@@ -4,9 +4,10 @@
 
 - [`小傅哥的《重学 Java 设计模式》` - 新鲜出炉，50天打造，18万字 **PDF下载**](http://book.bugstack.cn/#s/6AneBuNA)
 - [`⭐小傅哥的《Java 面经手册》`- 全书5章29节，417页11.5万字，完稿&发版！ **PDF下载**](https://download.csdn.net/download/Yao__Shun__Yu/14932325?spm=1001.2014.3001.5501)
-- [`🌈小傅哥的《SpringBoot 中间件设计和开发》`](https://juejin.cn/book/6940996508632219689)
+- [`🌈小傅哥的《SpringBoot 中间件设计和开发》`-小册16个中间件实现，包括测试工程等共计30个代码库，每一章节都会对应有一个中间件的设计和实现!](https://juejin.cn/book/6940996508632219689)
 
 ------
+- [你说，怎么把Bean塞到Spring容器？](https://bugstack.cn/interview/2021/03/30/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC28%E7%AF%87-%E4%BD%A0%E8%AF%B4-%E6%80%8E%E4%B9%88%E6%8A%8ABean%E5%A1%9E%E5%88%B0Spring%E5%AE%B9%E5%99%A8.html)
 - [刚火了的中台转头就拆，一大波公司放不下又拿不起来！](https://bugstack.cn/framework/2021/03/24/%E5%88%9A%E7%81%AB%E4%BA%86%E7%9A%84%E4%B8%AD%E5%8F%B0%E8%BD%AC%E5%A4%B4%E5%B0%B1%E6%8B%86-%E4%B8%80%E5%A4%A7%E6%B3%A2%E5%85%AC%E5%8F%B8%E6%94%BE%E4%B8%8D%E4%B8%8B%E5%8F%88%E6%8B%BF%E4%B8%8D%E8%B5%B7%E6%9D%A5.html)
 - [教你手撸 SpringBoot 脚手架！](https://bugstack.cn/framework/2021/03/14/%E4%B8%8D%E9%87%8D%E5%A4%8D%E9%80%A0%E8%BD%AE%E5%AD%90%E5%8F%AA%E6%98%AF%E9%AA%97%E5%B0%8F%E5%AD%A9%E5%AD%90%E7%9A%84-%E6%95%99%E4%BD%A0%E6%89%8B%E6%92%B8-SpringBoot-%E8%84%9A%E6%89%8B%E6%9E%B6.html)
 - [面试现场：小伙伴美团一面的分享和分析(含解答)](https://bugstack.cn/interview/2021/03/07/%E9%9D%A2%E8%AF%95%E7%8E%B0%E5%9C%BA-%E5%B0%8F%E4%BC%99%E4%BC%B4%E7%BE%8E%E5%9B%A2%E4%B8%80%E9%9D%A2%E7%9A%84%E5%88%86%E4%BA%AB%E5%92%8C%E5%88%86%E6%9E%90-%E5%90%AB%E8%A7%A3%E7%AD%94.html)
