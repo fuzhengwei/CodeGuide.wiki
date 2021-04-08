@@ -302,6 +302,7 @@
 - [`面经手册 · 第27篇《JVM 判断对象已死，实践验证GC回收》`](https://bugstack.cn/interview/2021/01/20/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC27%E7%AF%87-JVM-%E5%88%A4%E6%96%AD%E5%AF%B9%E8%B1%A1%E5%B7%B2%E6%AD%BB-%E5%AE%9E%E8%B7%B5%E9%AA%8C%E8%AF%81GC%E5%9B%9E%E6%94%B6.html)
 - [`面试现场：小伙伴美团一面的分享和分析(含解答)`](https://bugstack.cn/interview/2021/03/07/%E9%9D%A2%E8%AF%95%E7%8E%B0%E5%9C%BA-%E5%B0%8F%E4%BC%99%E4%BC%B4%E7%BE%8E%E5%9B%A2%E4%B8%80%E9%9D%A2%E7%9A%84%E5%88%86%E4%BA%AB%E5%92%8C%E5%88%86%E6%9E%90-%E5%90%AB%E8%A7%A3%E7%AD%94.html)
 - [`面经手册 · 第28篇《你说，怎么把Bean塞到Spring容器？》`](https://bugstack.cn/interview/2021/03/30/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC28%E7%AF%87-%E4%BD%A0%E8%AF%B4-%E6%80%8E%E4%B9%88%E6%8A%8ABean%E5%A1%9E%E5%88%B0Spring%E5%AE%B9%E5%99%A8.html)
+- [`面经手册 · 第29篇《Spring IOC 特性有哪些，不会读不懂源码！》`](https://bugstack.cn/interview/2021/04/07/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC29%E7%AF%87-Spring-IOC-%E7%89%B9%E6%80%A7%E6%9C%89%E5%93%AA%E4%BA%9B-%E4%B8%8D%E4%BC%9A%E8%AF%BB%E4%B8%8D%E6%87%82%E6%BA%90%E7%A0%81.html)
 
 ## :racehorse: 码场故事
 
