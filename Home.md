@@ -335,6 +335,7 @@
 - [`数学，离一个程序员有多近？`](https://bugstack.cn/itstack-code-life/2021/01/17/%E6%95%B0%E5%AD%A6-%E7%A6%BB%E4%B8%80%E4%B8%AA%E7%A8%8B%E5%BA%8F%E5%91%98%E6%9C%89%E5%A4%9A%E8%BF%91.html)
 - [`一天建4个，小傅哥教你搭博客！`](https://bugstack.cn/itstack-code-life/2021/01/24/%E4%B8%80%E5%A4%A9%E5%BB%BA4%E4%B8%AA-%E5%B0%8F%E5%82%85%E5%93%A5%E6%95%99%E4%BD%A0%E6%90%AD%E5%8D%9A%E5%AE%A2.html)
 - [`这一年，像踏码进货一样！`](https://bugstack.cn/itstack-code-life/2021/01/31/%E8%BF%99%E4%B8%80%E5%B9%B4-%E6%83%B3%E8%B8%8F%E7%A0%81%E8%BF%9B%E8%B4%A7%E4%B8%80%E6%A0%B7.html)
+- [`Cloudreve 自建云盘实践，我说了没人能限得了我的容量和速度！`](https://bugstack.cn/itstack-code-life/2021/04/11/Cloudreve-%E8%87%AA%E5%BB%BA%E4%BA%91%E7%9B%98%E5%AE%9E%E8%B7%B5-%E6%88%91%E8%AF%B4%E4%BA%86%E6%B2%A1%E4%BA%BA%E8%83%BD%E9%99%90%E5%BE%97%E4%BA%86%E6%88%91%E7%9A%84%E5%AE%B9%E9%87%8F%E5%92%8C%E9%80%9F%E5%BA%A6.html)
 
 ## :factory: 架构设计
 
