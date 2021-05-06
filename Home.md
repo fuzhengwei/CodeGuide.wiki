@@ -304,6 +304,7 @@
 - [`面经手册 · 第28篇《你说，怎么把Bean塞到Spring容器？》`](https://bugstack.cn/interview/2021/03/30/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC28%E7%AF%87-%E4%BD%A0%E8%AF%B4-%E6%80%8E%E4%B9%88%E6%8A%8ABean%E5%A1%9E%E5%88%B0Spring%E5%AE%B9%E5%99%A8.html)
 - [`面经手册 · 第29篇《Spring IOC 特性有哪些，不会读不懂源码！》`](https://bugstack.cn/interview/2021/04/07/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC29%E7%AF%87-Spring-IOC-%E7%89%B9%E6%80%A7%E6%9C%89%E5%93%AA%E4%BA%9B-%E4%B8%8D%E4%BC%9A%E8%AF%BB%E4%B8%8D%E6%87%82%E6%BA%90%E7%A0%81.html)
 - [`面经手册 · 第30篇《关于 Spring 中 getBean 的全流程源码解析》`](https://bugstack.cn/interview/2021/04/18/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC30%E7%AF%87-%E5%85%B3%E4%BA%8E-Spring-%E4%B8%AD-getBean-%E7%9A%84%E5%85%A8%E6%B5%81%E7%A8%8B%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90.html)
+- [`面经手册 · 第31篇《Spring Bean IOC、AOP 循环依赖解读》`](https://bugstack.cn/interview/2021/05/05/%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C-%E7%AC%AC31%E7%AF%87-Spring-Bean-IOC-AOP-%E5%BE%AA%E7%8E%AF%E4%BE%9D%E8%B5%96%E8%A7%A3%E8%AF%BB.html)
 
 ## :racehorse: 码场故事
 
