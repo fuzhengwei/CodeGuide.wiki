@@ -42,6 +42,7 @@
 | 19 | :bookmark_tabs: | [`面经手册`](#bookmark_tabs-面经手册) | [interview](https://github.com/fuzhengwei/interview) |
 |   20  |   :racehorse:    |   [`码场故事`](#racehorse-码场故事)  |   -   |
 | 21 | :factory: | [`架构设计`](#factory-架构设计) |  -  |
+| 22 | :seedling: | [`Spring手撸专栏`](#) | [small-spring](https://github.com/fuzhengwei/small-spring) | 
 
 **如果**，以上某些资源不能下载获取，可以添加作者：小傅哥，微信(fustack)
 
