@@ -43,6 +43,7 @@
 |   20  |   :racehorse:    |   [`码场故事`](#racehorse-码场故事)  |   -   |
 | 21 | :factory: | [`架构设计`](#factory-架构设计) |  -  |
 | 22 | :seedling: | [`Spring手撸专栏`](#seedling-Spring手撸专栏) | [small-spring](https://github.com/fuzhengwei/small-spring) | 
+| 23 | :cloud: | [`云服务学习`](#cloud-云服务学习) | [云服务学习](https://www.yuque.com/fuzhengwei/hzgecg/hvoy2a) | 
 
 **如果**，以上某些资源不能下载获取，可以添加作者：小傅哥，微信(fustack)
 
