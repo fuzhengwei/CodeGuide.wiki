@@ -361,6 +361,27 @@
 - [`《Spring 手撸专栏》第 5 章：一鸣惊人，为Bean对象注入属性和依赖Bean的功能实现`](https://bugstack.cn/spring/2021/06/02/%E7%AC%AC5%E7%AB%A0-%E4%B8%80%E9%B8%A3%E6%83%8A%E4%BA%BA-%E4%B8%BABean%E5%AF%B9%E8%B1%A1%E6%B3%A8%E5%85%A5%E5%B1%9E%E6%80%A7%E5%92%8C%E4%BE%9D%E8%B5%96Bean%E7%9A%84%E5%8A%9F%E8%83%BD%E5%AE%9E%E7%8E%B0.html)
 - [`《Spring 手撸专栏》第 6 章：气吞山河，设计与实现资源加载器，从Spring.xml解析和注册Bean对象`](https://bugstack.cn/spring/2021/06/09/%E7%AC%AC6%E7%AB%A0-%E6%B0%94%E5%90%9E%E5%B1%B1%E6%B2%B3-%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0%E8%B5%84%E6%BA%90%E5%8A%A0%E8%BD%BD%E5%99%A8-%E4%BB%8ESpring.xml%E8%A7%A3%E6%9E%90%E5%92%8C%E6%B3%A8%E5%86%8CBean%E5%AF%B9%E8%B1%A1.html)
 
+## :cloud: 云服务学习
+
+**学习视频**：[https://www.bilibili.com/video/BV1HK4y1X7Dr](https://www.bilibili.com/video/BV1HK4y1X7Dr)
+
+- [x] 第1天：购买79元服务器，[https://dashi.aliyun.com/site/xiaofuge/618](https://dashi.aliyun.com/site/xiaofuge/618) 配置云服务器，xshell链接，初始化环境	
+- [x] 第2天：重置系统安装宝塔，配置博客站点 [https://www.bilibili.com/video/BV1HK4y1X7Dr](https://www.bilibili.com/video/BV1HK4y1X7Dr)
+- [x] 第3天：购买.cn域名，提交备案操作手册	
+- [x] 第4天：搭建java运行环境、jdk、tomcat、mysql [https://www.bilibili.com/video/BV1BZ4y1W7fC](https://www.bilibili.com/video/BV1BZ4y1W7fC)
+- [x] 第5天：部署Netty聊天室到云环境，与室友测试聊天程序 [https://www.bilibili.com/video/BV1BZ4y1W7fC](https://www.bilibili.com/video/BV1BZ4y1W7fC)
+- [ ] 第6天：安装Elasticsearch、elasticsearch-head、Kibana，测试x-pack-sql-jdbc与云服务es数据交互	
+- [ ] 第7天：安装docker容器，配置云环境，练习命令	
+- [ ] 第8天：又购买2台，搭配使用，部署分布式系统，rpc、mq、分布式任务，测试应用程序	
+- [ ] 第9天：mysql数据通过binlog同步到ES，以及双机备份	
+- [ ] 第10天：域名备案完成，使用宝塔配置域名、ssl、反向代理等，搭建完整博客环境	
+- [ ] 第11天：学习phpwind、Discuz，搭建论坛	
+- [ ] 第12天：搭建个人完整博客系统，采用Jekyll静态博客，本地初始化，通过ftp上传到云服务	
+- [ ] 第13天：搭建wordpress，尝试其他动态博客配置使用	
+- [ ] 第14天：选型Go语言 cloudreve 网盘，进行搭建测试	
+- [ ] 第15天：选型PHP语言 nextcloud网盘，进行搭建测试	
+- [ ] 第16天：承接老舅的需求，把域名和服务器以及一个乡村超时论坛，5万元，卖给老舅。 
+
 ---
 
 ##  转载分享
