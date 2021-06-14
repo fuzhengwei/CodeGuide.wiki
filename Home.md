@@ -366,6 +366,7 @@
 
 - **云服务器**：[79元1年，226元3年，新人服务器](https://dashi.aliyun.com/site/xiaofuge/618)
 - **视频课程**：关注小傅哥的微信视频号，小傅哥の码场
+
 ![小傅哥の码场](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/assets/img/fuvideo.jpeg?raw=true)
 
 - [x] 第1天：购买79元服务器，[https://dashi.aliyun.com/site/xiaofuge/618](https://dashi.aliyun.com/site/xiaofuge/618) 配置云服务器，xshell链接，初始化环境	
