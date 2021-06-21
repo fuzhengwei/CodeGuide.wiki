@@ -7,6 +7,7 @@
 - [`🌈小傅哥的《SpringBoot 中间件设计和开发》`-小册16个中间件实现，包括测试工程等共计30个代码库，每一章节都会对应有一个中间件的设计和实现!](https://juejin.cn/book/6940996508632219689)
 
 ------
+- [我，有12万+粉丝啦！](https://bugstack.cn/itstack-code-life/2021/06/20/%E6%88%91-%E6%9C%8910%E4%B8%87+%E7%B2%89%E4%B8%9D%E5%95%A6.html)
 - [我要带你撸 Spring 啦！](https://bugstack.cn/spring/2021/05/16/%E7%AC%AC1%E7%AB%A0-%E5%BC%80%E7%AF%87%E4%BB%8B%E7%BB%8D-%E6%89%8B%E5%86%99Spring%E8%83%BD%E7%BB%99%E4%BD%A0%E5%B8%A6%E6%9D%A5%E4%BB%80%E4%B9%88.html)
 - [毕业前写了20万行代码，让我从成为同学眼里的面霸！](https://bugstack.cn/itstack-code-life/2021/05/09/%E5%A4%A7%E5%AD%A6%E6%AF%95%E4%B8%9A%E8%A6%81%E5%86%99%E5%A4%9A%E5%B0%91%E8%A1%8C%E4%BB%A3%E7%A0%81-%E6%89%8D%E8%83%BD%E4%B8%8D%E7%94%A8%E8%8A%B1%E9%92%B1%E5%9F%B9%E8%AE%AD%E5%B0%B1%E6%89%BE%E5%88%B0%E4%B8%80%E4%BB%BD%E5%BC%80%E5%8F%91%E5%B7%A5%E4%BD%9C.html)
 - [Cloudreve 自建云盘实践](https://bugstack.cn/itstack-code-life/2021/04/11/Cloudreve-%E8%87%AA%E5%BB%BA%E4%BA%91%E7%9B%98%E5%AE%9E%E8%B7%B5-%E6%88%91%E8%AF%B4%E4%BA%86%E6%B2%A1%E4%BA%BA%E8%83%BD%E9%99%90%E5%BE%97%E4%BA%86%E6%88%91%E7%9A%84%E5%AE%B9%E9%87%8F%E5%92%8C%E9%80%9F%E5%BA%A6.html)
