@@ -32,7 +32,7 @@
 - [`JavaGuide` - Java学习+面试指南](https://github.com/Snailclimb/JavaGuide)
 - [`bestJavaer` - 程序员学习教程](https://github.com/crisxuan/bestJavaer)
 - [`JavaBooks` - 程序员常读书单](https://github.com/itwanger/JavaBooks)
-- [`mall` - 电商系统](https://github.com/macrozheng/mall)
+- [`mall` - 一整套电商系统](https://github.com/macrozheng/mall)
 
 **:books: 目录**
 
