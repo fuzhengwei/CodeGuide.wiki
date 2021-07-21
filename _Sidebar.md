@@ -50,17 +50,10 @@
 - [`谢飞机简历模板`](https://github.com/fuzhengwei/CodeGuide/wiki/谢飞机简历模板.md)
 - [`程序员们的愿望` :monkey_face:](https://github.com/fuzhengwei/CodeGuide/issues/111)
 
-**:calendar: 归档**
+**:feet: 友链**
 
-- [`2020年12月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020年12月)
-- [`2020年11月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020年11月)
-- [`2020年10月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020年10月)
-- [`2020年09月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020年09月)
-- [`2020年08月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020年08月)
-- [`2020年07月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020年07月)
-- [`2020年06月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020年06月)
-- [`2020年05月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020年05月)
-- [`2020年04月`](https://github.com/fuzhengwei/CodeGuide/wiki/2020年04月)
+- [`JavaGuide`](https://github.com/Snailclimb/JavaGuide)
+- [`JavaBooks`](https://github.com/itwanger/JavaBooks)
 
 **:books: 目录**
 
