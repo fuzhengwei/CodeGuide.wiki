@@ -52,8 +52,9 @@
 
 **:feet: 友链**
 
-- [`JavaGuide`](https://github.com/Snailclimb/JavaGuide)
-- [`JavaBooks`](https://github.com/itwanger/JavaBooks)
+- [`JavaGuide - Java学习+面试指南`](https://github.com/Snailclimb/JavaGuide)
+- [`bestJavaer - 程序员学习教程`](https://github.com/crisxuan/bestJavaer)
+- [`JavaBooks - 程序员常读书单`](https://github.com/itwanger/JavaBooks)
 
 **:books: 目录**
 
