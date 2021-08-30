@@ -5,7 +5,7 @@
 - [`小傅哥的《重学 Java 设计模式》` - 全书彩印、重绘类图、添加内容](https://item.jd.com/13218336.html)
 - [`⭐小傅哥的《Java 面经手册》`- 全书5章29节，417页11.5万字，完稿&发版！ **PDF下载**](https://download.csdn.net/download/Yao__Shun__Yu/14932325?spm=1001.2014.3001.5501)
 - [`小傅哥的《手撸 Spring》`](https://download.csdn.net/download/Yao__Shun__Yu/21009038) - 通过带着读者手写简化版 Spring 框架，了解 Spring 核心原理。
-- [`🌈小傅哥的《SpringBoot 中间件设计和开发》`-小册16个中间件实现，包括测试工程等共计30个代码库，每一章节都会对应有一个中间件的设计和实现!](https://juejin.cn/book/6940996508632219689)
+- [`🌈小傅哥的《SpringBoot 中间件设计和开发》`-小册16个中间件开发30个代码库，每一章节都会对应有一个中间件的设计和实现!](https://juejin.cn/book/6940996508632219689)
 
 ---
 - [带头撸抽奖系统，DDD + RPC 开发分布式架构！](https://bugstack.cn/framework/2021/08/22/%E5%B8%A6%E5%A4%B4%E6%92%B8%E9%A1%B9%E7%9B%AE-DDD-+-RPC-%E5%BC%80%E5%8F%91%E5%88%86%E5%B8%83%E5%BC%8F%E6%9E%B6%E6%9E%84-%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F.html)
