@@ -43,7 +43,8 @@
 |   20  |   :racehorse:    |   [`码场故事`](#racehorse-码场故事)  |   -   |
 | 21 | :factory: | [`架构设计`](#factory-架构设计) |  -  |
 | 22 | :seedling: | [`Spring手撸专栏`](#seedling-Spring手撸专栏) | [small-spring](https://github.com/fuzhengwei/small-spring) | 
-| 23 | :cloud: | [`云服务学习`](#cloud-云服务学习) | [云服务学习](https://www.yuque.com/fuzhengwei/hzgecg/hvoy2a) | 
+| 23 | :steam_locomotive: | [`带头撸抽奖系统，DDD + RPC 开发分布式架构！`]() | [https://t.zsxq.com/jAi2nUf](https://t.zsxq.com/jAi2nUf) |
+| 24 | :cloud: | [`云服务学习`](#cloud-云服务学习) | [云服务学习](https://www.yuque.com/fuzhengwei/hzgecg/hvoy2a) | 
 
 **如果**，以上某些资源不能下载获取，可以添加作者：小傅哥，微信(fustack)
 
@@ -375,6 +376,15 @@
 - [x] [`【PDF专属】第 16 章：战无不胜，给代理对象的属性设置值`](https://download.csdn.net/download/Yao__Shun__Yu/21009038)
 - [x] [`【PDF专属】第 17 章：攻无不克，通过三级缓存解决循环依赖`](https://download.csdn.net/download/Yao__Shun__Yu/21009038)
 - [x] [`【PDF专属】第 18 章：挂印封刀，数据类型转换工厂设计实现`](https://download.csdn.net/download/Yao__Shun__Yu/21009038)
+
+## :steam_locomotive: 带头撸抽奖系统，DDD + RPC 开发分布式架构！
+
+- [`第01节：开篇介绍`](https://bugstack.cn/framework/2021/08/22/%E5%B8%A6%E5%A4%B4%E6%92%B8%E9%A1%B9%E7%9B%AE-DDD-+-RPC-%E5%BC%80%E5%8F%91%E5%88%86%E5%B8%83%E5%BC%8F%E6%9E%B6%E6%9E%84-%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F.html)
+- [`第02节：搭建(DDD + RPC)架构`](https://bugstack.cn/framework/2021/08/22/%E5%B8%A6%E5%A4%B4%E6%92%B8%E9%A1%B9%E7%9B%AE-DDD-+-RPC-%E5%BC%80%E5%8F%91%E5%88%86%E5%B8%83%E5%BC%8F%E6%9E%B6%E6%9E%84-%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F.html)
+- [`第03节：跑通广播模式RPC过程调用`](https://bugstack.cn/framework/2021/08/22/%E5%B8%A6%E5%A4%B4%E6%92%B8%E9%A1%B9%E7%9B%AE-DDD-+-RPC-%E5%BC%80%E5%8F%91%E5%88%86%E5%B8%83%E5%BC%8F%E6%9E%B6%E6%9E%84-%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F.html)
+- [`第04节：抽奖活动策略库表设计`](https://bugstack.cn/framework/2021/08/22/%E5%B8%A6%E5%A4%B4%E6%92%B8%E9%A1%B9%E7%9B%AE-DDD-+-RPC-%E5%BC%80%E5%8F%91%E5%88%86%E5%B8%83%E5%BC%8F%E6%9E%B6%E6%9E%84-%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F.html)
+- [`第05节：抽奖策略领域模块开发`](https://bugstack.cn/framework/2021/08/22/%E5%B8%A6%E5%A4%B4%E6%92%B8%E9%A1%B9%E7%9B%AE-DDD-+-RPC-%E5%BC%80%E5%8F%91%E5%88%86%E5%B8%83%E5%BC%8F%E6%9E%B6%E6%9E%84-%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F.html)
+- [`第06节：模板模式处理抽奖流程`](https://bugstack.cn/framework/2021/08/22/%E5%B8%A6%E5%A4%B4%E6%92%B8%E9%A1%B9%E7%9B%AE-DDD-+-RPC-%E5%BC%80%E5%8F%91%E5%88%86%E5%B8%83%E5%BC%8F%E6%9E%B6%E6%9E%84-%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F.html)
 
 ## :cloud: 云服务学习
 
