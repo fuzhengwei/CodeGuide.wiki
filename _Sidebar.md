@@ -8,7 +8,7 @@
 - [`🌈小傅哥的《SpringBoot 中间件设计和开发》`-小册16个中间件实现，包括测试工程等共计30个代码库，每一章节都会对应有一个中间件的设计和实现!](https://juejin.cn/book/6940996508632219689)
 
 ---
-
+- [带头撸抽奖系统，DDD + RPC 开发分布式架构！](https://bugstack.cn/framework/2021/08/22/%E5%B8%A6%E5%A4%B4%E6%92%B8%E9%A1%B9%E7%9B%AE-DDD-+-RPC-%E5%BC%80%E5%8F%91%E5%88%86%E5%B8%83%E5%BC%8F%E6%9E%B6%E6%9E%84-%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F.html)
 - [以一己之力，生抗美团技术博客！](https://bugstack.cn/itstack-code-life/2021/07/03/%E4%BB%A5%E4%B8%80%E5%B7%B1%E4%B9%8B%E5%8A%9B-%E7%94%9F%E6%8A%97%E7%BE%8E%E5%9B%A2%E6%8A%80%E6%9C%AF%E5%8D%9A%E5%AE%A2.html)
 - [我，有12万+粉丝啦！](https://bugstack.cn/itstack-code-life/2021/06/20/%E6%88%91-%E6%9C%8910%E4%B8%87+%E7%B2%89%E4%B8%9D%E5%95%A6.html)
 - [我要带你撸 Spring 啦！](https://bugstack.cn/spring/2021/05/16/%E7%AC%AC1%E7%AB%A0-%E5%BC%80%E7%AF%87%E4%BB%8B%E7%BB%8D-%E6%89%8B%E5%86%99Spring%E8%83%BD%E7%BB%99%E4%BD%A0%E5%B8%A6%E6%9D%A5%E4%BB%80%E4%B9%88.html)
