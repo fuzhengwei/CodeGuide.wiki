@@ -181,6 +181,7 @@
 - [`开发基于SpringBoot的分布式任务中间件DcsSchedule(为开源贡献力量)`](https://bugstack.cn/itstack-ark-middleware/2019/12/08/%E5%BC%80%E5%8F%91%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%88%86%E5%B8%83%E5%BC%8F%E4%BB%BB%E5%8A%A1%E4%B8%AD%E9%97%B4%E4%BB%B6DcsSchedule(%E4%B8%BA%E5%BC%80%E6%BA%90%E8%B4%A1%E7%8C%AE%E5%8A%9B%E9%87%8F).html)
 - [`《SpringBoot 中间件设计和开发》| 对，小傅哥的掘金小册上线啦，这次教你造火箭！`](https://bugstack.cn/itstack-ark-middleware/2021/03/31/SpringBoot-%E4%B8%AD%E9%97%B4%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BC%80%E5%8F%91-%E4%B8%93%E6%A0%8F%E5%B0%8F%E5%86%8C%E4%B8%8A%E7%BA%BF%E5%95%A6.html)
 - [`技术调研，IDEA 插件怎么开发？`](https://bugstack.cn/itstack-ark-middleware/2021/08/27/%E6%8A%80%E6%9C%AF%E8%B0%83%E7%A0%94-IDEA-%E6%8F%92%E4%BB%B6%E6%80%8E%E4%B9%88%E5%BC%80%E5%8F%91.html)
+- [`p3c 插件，是怎么检查出你那屎山的代码？`](https://bugstack.cn/itstack-demo-any/2021/09/27/p3c-%E6%8F%92%E4%BB%B6-%E6%98%AF%E6%80%8E%E4%B9%88%E6%A3%80%E6%9F%A5%E5%87%BA%E4%BD%A0%E9%82%A3%E5%B1%8E%E5%B1%B1%E7%9A%84%E4%BB%A3%E7%A0%81.html)
 
 ## :art: 服务框架搭建
 
