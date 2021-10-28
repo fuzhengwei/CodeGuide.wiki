@@ -7,7 +7,7 @@
 - [`小傅哥的《手撸 Spring》`](https://download.csdn.net/download/Yao__Shun__Yu/21009038) - 通过带着读者手写简化版 Spring 框架，了解 Spring 核心原理
 - [`🌈小傅哥的《SpringBoot 中间件设计和开发》`](https://juejin.cn/book/6940996508632219689) - 小册16个中间件开发30个代码库
 
-**:books: 目录**
+**⛳ 目录**
 
 1. [源码](#1-%E6%BA%90%E7%A0%81) - :octocat: 公众号：[`bugstack虫洞栈`](https://bugstack.cn/images/personal/qrcode.png) 文章所涉及到的全部开源代码
 2. [Java](#2-java)
