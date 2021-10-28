@@ -53,10 +53,10 @@
 - [`JavaBooks` - 程序员常读书单](https://github.com/itwanger/JavaBooks)
 - [`mall` - 一整套电商系统](https://github.com/macrozheng/mall)
 
-### [:rose: 转载分享](#转载分享)
+### [转载分享](#9-转载分享)
 
-### [:love_letter: 与我联系](#与我联系)
+### [:rose: 参与贡献](#10-参与贡献)
 
-### [:ear_of_rice: 参与贡献](#参与贡献)
+### [:love_letter: 与我联系](#11-与我联系)
 
-### [:bowtie: 致谢](#致谢)
+### [:bowtie: 致谢](#12-致谢)
