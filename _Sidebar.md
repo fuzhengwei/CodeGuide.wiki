@@ -2,10 +2,10 @@
 
 **:dragon_face: 头条**
 
-- [`小傅哥的《重学 Java 设计模式》` - 全书彩印、重绘类图、添加内容](https://item.jd.com/13218336.html)
-- [`⭐小傅哥的《Java 面经手册》`- 全书5章29节，417页11.5万字，完稿&发版！ **PDF下载**](https://download.csdn.net/download/Yao__Shun__Yu/14932325?spm=1001.2014.3001.5501)
-- [`小傅哥的《手撸 Spring》`](https://download.csdn.net/download/Yao__Shun__Yu/21009038) - 通过带着读者手写简化版 Spring 框架，了解 Spring 核心原理。
-- [`🌈小傅哥的《SpringBoot 中间件设计和开发》`-小册16个中间件开发30个代码库，每一章节都会对应有一个中间件的设计和实现!](https://juejin.cn/book/6940996508632219689)
+- [`小傅哥的《重学 Java 设计模式》`](https://item.jd.com/13218336.html) - 全书彩印、重绘类图、添加内容
+- [`⭐小傅哥的《Java 面经手册》`](https://download.csdn.net/download/Yao__Shun__Yu/14932325) - 全书5章29节，417页11.5万字，完稿&发版
+- [`小傅哥的《手撸 Spring》`](https://download.csdn.net/download/Yao__Shun__Yu/21009038) - 通过带着读者手写简化版 Spring 框架，了解 Spring 核心原理
+- [`🌈小傅哥的《SpringBoot 中间件设计和开发》`](https://juejin.cn/book/6940996508632219689) - 小册16个中间件开发30个代码库
 
 **:books: 目录**
 
