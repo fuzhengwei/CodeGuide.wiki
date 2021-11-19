@@ -1,13 +1,13 @@
 # CodeGuide | 程序员编码指南
 
-> 你好，我是小傅哥，《重学Java设计模式》图书作者，一线互联网 Java 工程师、架构师。[:pencil2: 虫洞栈，博主](https://bugstack.cn)，[:memo: 关于我](https://bugstack.cn/md/other/guide-to-reading.html) 
+> 你好，我是小傅哥，[《重学Java设计模式》](https://item.jd.com/13218336.html) 图书作者，一线互联网 Java 工程师、架构师。[:pencil2: 虫洞栈，博主](https://bugstack.cn)，[:memo: 关于我](https://bugstack.cn/md/other/guide-to-reading.html) 
 
-🚜 **虫洞栈博客，帮你：上最快的车、爬最高的坡、拿最贵的Offer！** 
+🚜 **虫洞栈，与你：上最快的车、唠最狠的嗑，爬最高的坡、拿最贵的Offer！** 
 
 - 👉 如果你不知道自己要从哪开始、要学什么、有什么结果，请看 [阅读指南](https://bugstack.cn/md/other/guide-to-reading.html) 这是一个码农研发人员提升自身技术栈广度和深度的经验之路，也是小傅哥的亲身学习经历汇总！
 - 👉 如果你是刚入行、在外包、跨语言学习、想跳槽大厂、缺少学习动力等，可以阅读小傅哥的成长故事，这个系列包括了我的个人在外包到大厂的成长、跳槽的过程、互联网的学习经历 Go -> [关于小傅哥](https://bugstack.cn/md/about/me/2020-08-25-13%E5%B9%B4%E6%AF%95%E4%B8%9A%EF%BC%8C%E7%94%A8%E4%B8%A4%E5%B9%B4%E6%97%B6%E9%97%B4%E4%BB%8E%E5%A4%96%E5%8C%85%E8%B5%B0%E8%BF%9B%E4%BA%92%E8%81%94%E7%BD%91%E5%A4%A7%E5%8E%82.html)
 - 👉 推荐 [在线阅读 bugstack.cn](https://bugstack.cn) (Github 访问速度比较慢可能会导致部分图片无法刷新出来)
-- **云服务器**：[60元1年，180元3年，新人服务器](https://www.aliyun.com/minisite/goods?taskPkg=1111ydsrwb&pkgSid=11388&recordId=1033318&userCode=is4kfbdt) **云服务·视频课程**：关注小傅哥的微信视频号，`小傅哥の码场`
+- **云服务器**：[60元1年，180元3年，新人服务器](https://www.aliyun.com/minisite/goods?taskPkg=1111ydsrwb&pkgSid=11388&recordId=1033318&userCode=is4kfbdt) 云服务学习视频课程：[📺B站 `小傅哥の码场`](https://space.bilibili.com/15637440/channel/seriesdetail?sid=479958)
 
 <br/>
 <div align="center">
@@ -31,7 +31,7 @@
   		<tbody>
             <tr>
                <td align="center" valign="middle">
-                <a href="https://t.zsxq.com/jAi2nUf"><img src="https://github.com/fuzhengwei/CodeGuide/blob/master/docs/.vuepress/public/images/system/CodeGuide-xingqiu-3.png" width="900px"></a>
+                <a href="https://t.zsxq.com/jAi2nUf"><img src="https://bugstack.cn/images/system/CodeGuide-xingqiu-3.png" width="900px"></a>
               </td>       
             </tr>
   		</tbody>
@@ -46,11 +46,51 @@
 6. **知识星球**：[码农会锁](https://t.zsxq.com/jAi2nUf) - 技术解答/简历批阅/成长指导/内容分享/实战项目 - [《Lottery 抽奖系统 - 基于领域驱动设计的四层架构实践》](https://codechina.csdn.net/KnowledgePlanet/Lottery)
 7. **转载须知** ：以下所有文章如非文首说明皆为我（小傅哥）的原创，转载在文首注明出处，如发现恶意抄袭/搬运，会动用法律武器维护自己的权益。让我们一起维护一个良好的技术创作环境！⛽️
 
-![](https://bugstack.cn/assets/images/story/story-7-05.png)
+## ⛳ 目录
+
+1. [源码](https://github.com/fuzhengwei/CodeGuide#1-%E6%BA%90%E7%A0%81) - :octocat: 公众号：[`bugstack虫洞栈`](https://bugstack.cn/images/personal/qrcode.png) 文章所涉及到的全部开源代码
+2. [Java](https://github.com/fuzhengwei/CodeGuide#2-java)
+    - [2.1 面经手册](https://github.com/fuzhengwei/CodeGuide#21-%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)  `涵盖：数据结构、算法逻辑、并发编程、JVM、面试现场`
+    - [2.2 用Java实现JVM](https://github.com/fuzhengwei/CodeGuide#22-%E7%94%A8java%E5%AE%9E%E7%8E%B0jvm---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [2.3 基础技术](https://github.com/fuzhengwei/CodeGuide#23-%E5%9F%BA%E7%A1%80%E6%8A%80%E6%9C%AF---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+3. [Spring](https://github.com/fuzhengwei/CodeGuide#3-spring)
+    - [3.1 Spring 手撸专栏](https://github.com/fuzhengwei/CodeGuide#31-spring-%E6%89%8B%E6%92%B8%E4%B8%93%E6%A0%8F---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [3.2 Spring Cloud](https://github.com/fuzhengwei/CodeGuide#32-spring-cloud---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [3.3 源码分析(Mybatis、Quartz)](https://github.com/fuzhengwei/CodeGuide#33-%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90mybatisquartz---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+4. [面向对象](https://github.com/fuzhengwei/CodeGuide#4-%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1)
+    - [4.1 设计模式](https://github.com/fuzhengwei/CodeGuide#41-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [4.2 系统架构](https://github.com/fuzhengwei/CodeGuide#42-%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [4.3 开发规范&事故](https://github.com/fuzhengwei/CodeGuide#43-%E5%BC%80%E5%8F%91%E8%A7%84%E8%8C%83%E4%BA%8B%E6%95%85---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+5. [中间件](https://github.com/fuzhengwei/CodeGuide#5-%E4%B8%AD%E9%97%B4%E4%BB%B6)
+    - [5.1 SpringBoot 中间件开发](https://github.com/fuzhengwei/CodeGuide#51-springboot-%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%BC%80%E5%8F%91---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [5.2 IDEA-Plugin](https://github.com/fuzhengwei/CodeGuide#52-idea-plugin---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+6. [Netty 4.x](https://github.com/fuzhengwei/CodeGuide#6-netty-4x)
+    - [6.1 基础入门篇](https://github.com/fuzhengwei/CodeGuide#61-%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8%E7%AF%87---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [6.2 中级拓展篇](https://github.com/fuzhengwei/CodeGuide#62-%E4%B8%AD%E7%BA%A7%E6%8B%93%E5%B1%95%E7%AF%87---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [6.3 高级应用篇](https://github.com/fuzhengwei/CodeGuide#63-%E9%AB%98%E7%BA%A7%E5%BA%94%E7%94%A8%E7%AF%87---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [6.4 源码分析篇](https://github.com/fuzhengwei/CodeGuide#64-%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90%E7%AF%87---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+7. [字节码编程](https://github.com/fuzhengwei/CodeGuide#7-%E5%AD%97%E8%8A%82%E7%A0%81%E7%BC%96%E7%A8%8B)
+    - [7.1 框架](https://github.com/fuzhengwei/CodeGuide#71-%E6%A1%86%E6%9E%B6---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [7.2 全链路监控](https://github.com/fuzhengwei/CodeGuide#72-%E5%85%A8%E9%93%BE%E8%B7%AF%E7%9B%91%E6%8E%A7---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [7.3 文档(ASM-DOC)](https://github.com/fuzhengwei/CodeGuide#73-%E6%96%87%E6%A1%A3asm-doc---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+8. [实战项目](https://github.com/fuzhengwei/CodeGuide#8-%E5%AE%9E%E6%88%98%E9%A1%B9%E7%9B%AE)
+    - [IM Netty 仿PC端微信](https://github.com/fuzhengwei/CodeGuide#81-im-netty-%E4%BB%BFpc%E7%AB%AF%E5%BE%AE%E4%BF%A1---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)    
+    - [SpringBoot 中间件设计和开发](https://github.com/fuzhengwei/CodeGuide#82-springboot-%E4%B8%AD%E9%97%B4%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BC%80%E5%8F%91---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)    
+    - [Lottery 分布式抽奖系统](https://github.com/fuzhengwei/CodeGuide#83-lottery-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)    
+9. [部署 Dev-Ops](https://github.com/fuzhengwei/CodeGuide#8-%E9%83%A8%E7%BD%B2---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)    
+10. [PDF 下载](https://github.com/fuzhengwei/CodeGuide#10-pdf-%E4%B8%8B%E8%BD%BD)
+11. [关于](https://github.com/fuzhengwei/CodeGuide#8-%E5%85%B3%E4%BA%8E)
+    - [9.1 关于自己](https://github.com/fuzhengwei/CodeGuide#91-%E5%85%B3%E4%BA%8E%E8%87%AA%E5%B7%B1---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [9.2 关于学习](https://github.com/fuzhengwei/CodeGuide#92-%E5%85%B3%E4%BA%8E%E5%AD%A6%E4%B9%A0---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [9.3 关于工作](https://github.com/fuzhengwei/CodeGuide#93-%E5%85%B3%E4%BA%8E%E5%B7%A5%E4%BD%9C---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+12. [转载分享](https://github.com/fuzhengwei/CodeGuide#10-%E8%BD%AC%E8%BD%BD%E5%88%86%E4%BA%AB) 
+13. [参与贡献](https://github.com/fuzhengwei/CodeGuide#11-%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE) 🍁 `留下你的学习的Issue、PR，与同好同行、共同成长`
+14. [与我联系](https://github.com/fuzhengwei/CodeGuide#12-%E4%B8%8E%E6%88%91%E8%81%94%E7%B3%BB)
+15. [:rose: 致谢](https://github.com/fuzhengwei/CodeGuide#13-%E8%87%B4%E8%B0%A2)   
 
 ## 1. 源码
 
-1. `Netty 4.x 专题` [itstack-demo-netty](https://github.com/fuzhengwei/itstack-demo-netty)
+1. `Netty 4.x 专题` [itstack-demo-netty](https://github.com/fuzhengwei/itstack-demo-netty)、[网络调试助手 NetAssist](https://download.csdn.net/download/yao__shun__yu/11835105)
 2. `手写RPC框架` [itstack-demo-rpc](https://github.com/fuzhengwei/itstack-demo-rpc)
 3. `用Java实现JVM` [itstack-demo-jvm](https://github.com/fuzhengwei/itstack-demo-jvm)
 4. `基于JavaAgent的全链路监控` [itstack-demo-agent](https://github.com/fuzhengwei/itstack-demo-agent)
@@ -70,6 +110,7 @@
 18. `重学Java设计模式` [itstack-demo-design](https://github.com/fuzhengwei/itstack-demo-design) 
 19. `Java面经手册` [interview](https://github.com/fuzhengwei/interview)
 20. `Spring手撸专栏` [small-spring](https://github.com/fuzhengwei/small-spring)
+21. `IntelliJ IDEA 插件开发` [guide-idea-plugin](https://github.com/fuzhengwei/guide-idea-plugin)
 
 **如果**，以上某些资源不能下载获取，可以添加作者好友：小傅哥的微信(fustack)
 
@@ -330,8 +371,10 @@
 
 ### 5.2 IDEA-Plugin - 👉[**在线阅读**](https://bugstack.cn/md/assembly/idea-plugin/2021-08-27-%E6%8A%80%E6%9C%AF%E8%B0%83%E7%A0%94%EF%BC%8CIDEA%20%E6%8F%92%E4%BB%B6%E6%80%8E%E4%B9%88%E5%BC%80%E5%8F%91%EF%BC%9F.html)
 
-- [技术调研，IDEA 插件怎么开发？](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/assembly/idea-plugin/2021-08-27-%E6%8A%80%E6%9C%AF%E8%B0%83%E7%A0%94%EF%BC%8CIDEA%20%E6%8F%92%E4%BB%B6%E6%80%8E%E4%B9%88%E5%BC%80%E5%8F%91%EF%BC%9F.md)
-- [《IntelliJ IDEA 插件开发》第一节：两种方式创建插件工程](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/assembly/idea-plugin/2021-10-18-%E3%80%8AIntelliJ%20IDEA%20%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E3%80%8B%E7%AC%AC%E4%B8%80%E8%8A%82%EF%BC%9A%E4%B8%A4%E7%A7%8D%E6%96%B9%E5%BC%8F%E5%88%9B%E5%BB%BA%E6%8F%92%E4%BB%B6%E5%B7%A5%E7%A8%8B.md)
+- [《IntelliJ IDEA 插件开发》开篇：IDEA 插件怎么开发？](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/assembly/idea-plugin/2021-08-27-%E6%8A%80%E6%9C%AF%E8%B0%83%E7%A0%94%EF%BC%8CIDEA%20%E6%8F%92%E4%BB%B6%E6%80%8E%E4%B9%88%E5%BC%80%E5%8F%91%EF%BC%9F.md)
+- [《IntelliJ IDEA 插件开发》第1节：两种方式创建插件工程](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/assembly/idea-plugin/2021-10-18-%E3%80%8AIntelliJ%20IDEA%20%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E3%80%8B%E7%AC%AC%E4%B8%80%E8%8A%82%EF%BC%9A%E4%B8%A4%E7%A7%8D%E6%96%B9%E5%BC%8F%E5%88%9B%E5%BB%BA%E6%8F%92%E4%BB%B6%E5%B7%A5%E7%A8%8B.md)
+- [《IntelliJ IDEA 插件开发》第2节：配置窗体和侧边栏窗体的使用](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/assembly/idea-plugin/2021-11-03-%E3%80%8AIntelliJ%20IDEA%20%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E3%80%8B%E7%AC%AC%E4%BA%8C%E8%8A%82%EF%BC%9A%E9%85%8D%E7%BD%AE%E7%AA%97%E4%BD%93%E5%92%8C%E4%BE%A7%E8%BE%B9%E6%A0%8F%E7%AA%97%E4%BD%93%E7%9A%84%E4%BD%BF%E7%94%A8.md)
+- [《IntelliJ IDEA 插件开发》第3节：开发工具栏和Tab页，展示股票行情和K线](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/assembly/idea-plugin/2021-11-18-%E3%80%8AIntelliJ%20IDEA%20%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E3%80%8B%E7%AC%AC%E4%B8%89%E8%8A%82%EF%BC%9A%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E6%A0%8F%E5%92%8CTab%E9%A1%B5%EF%BC%8C%E5%B1%95%E7%A4%BA%E8%82%A1%E7%A5%A8%E8%A1%8C%E6%83%85%E5%92%8CK%E7%BA%BF.md)
 
 ## 6. Netty 4.x 
 
@@ -512,7 +555,106 @@
 
 </details>
 
-## 8. 部署 - 👉[**在线阅读**](https://bugstack.cn/md/devops/2019-08-12-windows%E7%8E%AF%E5%A2%83%E4%B8%8B%E5%AE%89%E8%A3%85elasticsearch6.2.2.html)
+## 8. 实战项目
+
+### 8.1 IM Netty 仿PC端微信 - 👉[**在线阅读**](https://bugstack.cn/md/project/im/2020-03-04-%E3%80%8ANetty+JavaFx%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%BF%E6%A1%8C%E9%9D%A2%E7%89%88%E5%BE%AE%E4%BF%A1%E8%81%8A%E5%A4%A9%E3%80%8B.html)
+
+- [介绍](https://bugstack.cn/md/project/im/2020-03-04-%E3%80%8ANetty+JavaFx%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%BF%E6%A1%8C%E9%9D%A2%E7%89%88%E5%BE%AE%E4%BF%A1%E8%81%8A%E5%A4%A9%E3%80%8B.html)
+- 第 1 章 - UI开发
+    - [1.0：专栏学习简述以及全套源码获取](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.1：PC端微信页面拆分及JavaFx使用](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.2：登陆框体实现(结构定义、输入框和登陆)](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.3：登陆框体事件与接口](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.4：聊天框体实现一(整体结构定义、侧边栏)](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.5：聊天框体实现二(对话栏)](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.6：聊天框体实现三(对话聊天框)](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.7：聊天框体实现四(好友栏)](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.8：聊天框体实现五(好友填充框)](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.9：聊天框体事件定义](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.10：练习篇-聊天表情框体实现](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [1.11：解答篇-聊天表情框体实现](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+
+<details><summary><a>👉显示更多</a></summary></br>    
+    
+- 第 2 章 - 架构设计
+    - [2.1：服务端架构设计](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [2.2：通信协议包定义](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [2.3：客户端架构设计](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [2.4：数据库表结构设计](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+- 第 3 章 - 功能实现 
+    - [3.1：登陆功能实现](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [3.2：搜索和添加好友](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [3.3：对话通知与应答](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [3.4：用户与好友通信](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [3.5：用户与群组通信](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [3.6：断线重连恢复通信](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [3.7：服务端控制台搭建](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [3.8：练习篇-聊天表情发送功能实现](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+    - [3.9：解答篇-聊天表情发送功能实现](https://gitbook.cn/gitchat/column/5e5d29ac3fbd2d3f5d05e05f)
+
+</details>
+
+### 8.2 SpringBoot 中间件设计和开发 - 👉[**在线阅读**](https://bugstack.cn/md/project/springboot-middleware/2021-03-31-%E3%80%8ASpringBoot%20%E4%B8%AD%E9%97%B4%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BC%80%E5%8F%91%E3%80%8B%E4%B8%93%E6%A0%8F%E5%B0%8F%E5%86%8C%E4%B8%8A%E7%BA%BF%E5%95%A6%EF%BC%81.html)
+
+- [中间件小册介绍](https://bugstack.cn/md/project/springboot-middleware/2021-03-31-%E3%80%8ASpringBoot%20%E4%B8%AD%E9%97%B4%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BC%80%E5%8F%91%E3%80%8B%E4%B8%93%E6%A0%8F%E5%B0%8F%E5%86%8C%E4%B8%8A%E7%BA%BF%E5%95%A6%EF%BC%81.html)
+- 第 1 部分 - 开篇
+    - [第 1 章 什么是中间件](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%201%20%E7%AB%A0%20%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E9%97%B4%E4%BB%B6.html)
+    - [第 2 章 【重要】小册学习介绍&源码授权](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%202%20%E7%AB%A0%20%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E5%B0%8F%E5%86%8C%E5%AD%A6%E4%B9%A0%E4%BB%8B%E7%BB%8D&%E6%BA%90%E7%A0%81%E6%8E%88%E6%9D%83.html)
+- 第 2 部分 - 服务治理
+    - [第 3 章 服务治理，统一白名单控制](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%203%20%E7%AB%A0%20%E6%9C%8D%E5%8A%A1%E6%B2%BB%E7%90%86%EF%BC%8C%E7%BB%9F%E4%B8%80%E7%99%BD%E5%90%8D%E5%8D%95%E6%8E%A7%E5%88%B6.html)
+    - [第 4 章 服务治理，超时熔断](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%204%20%E7%AB%A0%20%E6%9C%8D%E5%8A%A1%E6%B2%BB%E7%90%86%EF%BC%8C%E8%B6%85%E6%97%B6%E7%86%94%E6%96%AD.html)
+    - [第 5 章 服务治理，调用限流](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%205%20%E7%AB%A0%20%E6%9C%8D%E5%8A%A1%E6%B2%BB%E7%90%86%EF%BC%8C%E8%B0%83%E7%94%A8%E9%99%90%E6%B5%81.html)
+    - [第 6 章 服务治理，自定义拦截方法](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%206%20%E7%AB%A0%20%E6%9C%8D%E5%8A%A1%E6%B2%BB%E7%90%86%EF%BC%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8B%A6%E6%88%AA%E6%96%B9%E6%B3%95.html)
+- 第 3 部分 - ORM 框架
+    - [第 7 章 ORM 框架实现](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%207%20%E7%AB%A0%20ORM%20%E6%A1%86%E6%9E%B6%E5%AE%9E%E7%8E%B0.html)
+    - [第 8 章 ORM 框架与 Spring 集合](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%208%20%E7%AB%A0%20ORM%20%E6%A1%86%E6%9E%B6%E4%B8%8E%20Spring%20%E9%9B%86%E5%90%88.html)
+    - [第 9 章 结合 SpringBoot 开发 ORM Starter](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%209%20%E7%AB%A0%20%E7%BB%93%E5%90%88%20SpringBoot%20%E5%BC%80%E5%8F%91%20ORM%20Starter.html)
+    - [第 10 章 ES-JDBC 查询引擎](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%2010%20%E7%AB%A0%20ES-JDBC%20%E6%9F%A5%E8%AF%A2%E5%BC%95%E6%93%8E.html)
+    - [第 11 章 ES SpringBoot Starter 服务框架](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%2011%20%E7%AB%A0%20ES%20SpringBoot%20Starter%20%E6%9C%8D%E5%8A%A1%E6%A1%86%E6%9E%B6.html)
+    
+<details><summary><a>👉显示更多</a></summary></br>   
+    
+- 第 4 部分 - 分布式组件
+    - [第 12 章 RPC 框架实现](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%2012%20%E7%AB%A0%20RPC%20%E6%A1%86%E6%9E%B6%E5%AE%9E%E7%8E%B0.html)
+    - [第 13 章 数据库路由组件](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%2013%20%E7%AB%A0%20%E6%95%B0%E6%8D%AE%E5%BA%93%E8%B7%AF%E7%94%B1%E7%BB%84%E4%BB%B6.html)
+    - [第 14 章 Redis 简化使用封装](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%2014%20%E7%AB%A0%20Redis%20%E7%AE%80%E5%8C%96%E4%BD%BF%E7%94%A8%E5%B0%81%E8%A3%85.html)
+    - [第 15 章 分布式任务调度](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%2015%20%E7%AB%A0%20%E5%88%86%E5%B8%83%E5%BC%8F%E4%BB%BB%E5%8A%A1%E8%B0%83%E5%BA%A6.html)
+- 第 5 部分 - 字节码应用
+    - [第 16 章 非入侵监控设计，ASM 字节码插桩](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%2016%20%E7%AB%A0%20%E9%9D%9E%E5%85%A5%E4%BE%B5%E7%9B%91%E6%8E%A7%E8%AE%BE%E8%AE%A1%EF%BC%8CASM%20%E5%AD%97%E8%8A%82%E7%A0%81%E6%8F%92%E6%A1%A9.html)
+    - [第 17 章 非入侵监控设计，JVMTI 定位代码](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%2017%20%E7%AB%A0%20%E9%9D%9E%E5%85%A5%E4%BE%B5%E7%9B%91%E6%8E%A7%E8%AE%BE%E8%AE%A1%EF%BC%8CJVMTI%20%E5%AE%9A%E4%BD%8D%E4%BB%A3%E7%A0%81.html)
+    - [第 18 章 基于IDEA插件开发和字节码插桩技术，采集研发过程中代码执行信息](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%2018%20%E7%AB%A0%20%E5%9F%BA%E4%BA%8EIDEA%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E5%92%8C%E5%AD%97%E8%8A%82%E7%A0%81%E6%8F%92%E6%A1%A9%E6%8A%80%E6%9C%AF%EF%BC%8C%E9%87%87%E9%9B%86%E7%A0%94%E5%8F%91%E8%BF%87%E7%A8%8B%E4%B8%AD%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E4%BF%A1%E6%81%AF.html)
+- 第 6 部分
+    - [第 19 章 后记](https://bugstack.cn/md/project/springboot-middleware/%E7%AC%AC%2019%20%E7%AB%A0%20%E5%90%8E%E8%AE%B0.html)
+
+</details>
+
+### 8.3 Lottery 分布式抽奖系统 - 👉[**在线阅读**](https://bugstack.cn/md/project/lottery/%E7%AC%AC01%E8%8A%82%EF%BC%9A%E5%BC%80%E7%AF%87%E4%BB%8B%E7%BB%8D.html)
+
+- [第01节：开篇介绍](https://bugstack.cn/md/project/lottery/%E7%AC%AC01%E8%8A%82%EF%BC%9A%E5%BC%80%E7%AF%87%E4%BB%8B%E7%BB%8D.html)
+- [第02节：搭建DDD四层架构](https://bugstack.cn/md/project/lottery/%E7%AC%AC02%E8%8A%82%EF%BC%9A%E6%90%AD%E5%BB%BADDD%E5%9B%9B%E5%B1%82%E6%9E%B6%E6%9E%84.html)
+- [第03节：跑通广播模式RPC过程调用](https://bugstack.cn/md/project/lottery/%E7%AC%AC03%E8%8A%82%EF%BC%9A%E8%B7%91%E9%80%9A%E5%B9%BF%E6%92%AD%E6%A8%A1%E5%BC%8FRPC%E8%BF%87%E7%A8%8B%E8%B0%83%E7%94%A8.html)
+- [第04节：抽奖活动策略库表设计](https://bugstack.cn/md/project/lottery/%E7%AC%AC04%E8%8A%82%EF%BC%9A%E6%8A%BD%E5%A5%96%E6%B4%BB%E5%8A%A8%E7%AD%96%E7%95%A5%E5%BA%93%E8%A1%A8%E8%AE%BE%E8%AE%A1.html)
+- [第05节：抽奖策略领域模块开发](https://bugstack.cn/md/project/lottery/%E7%AC%AC05%E8%8A%82%EF%BC%9A%E6%8A%BD%E5%A5%96%E7%AD%96%E7%95%A5%E9%A2%86%E5%9F%9F%E6%A8%A1%E5%9D%97%E5%BC%80%E5%8F%91.html)
+
+<details><summary><a>👉显示更多</a></summary></br> 
+
+- [第06节：模板模式处理抽奖流程](https://bugstack.cn/md/project/lottery/%E7%AC%AC06%E8%8A%82%EF%BC%9A%E6%A8%A1%E6%9D%BF%E6%A8%A1%E5%BC%8F%E5%A4%84%E7%90%86%E6%8A%BD%E5%A5%96%E6%B5%81%E7%A8%8B.html)
+- [第07节：简单工厂搭建发奖领域](https://bugstack.cn/md/project/lottery/%E7%AC%AC07%E8%8A%82%EF%BC%9A%E7%AE%80%E5%8D%95%E5%B7%A5%E5%8E%82%E6%90%AD%E5%BB%BA%E5%8F%91%E5%A5%96%E9%A2%86%E5%9F%9F.html)
+- [第08节：活动领域的配置与状态](https://bugstack.cn/md/project/lottery/%E7%AC%AC08%E8%8A%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A2%86%E5%9F%9F%E7%9A%84%E9%85%8D%E7%BD%AE%E4%B8%8E%E7%8A%B6%E6%80%81.html)
+- [第09节：ID生成策略领域开发](https://bugstack.cn/md/project/lottery/%E7%AC%AC09%E8%8A%82%EF%BC%9AID%E7%94%9F%E6%88%90%E7%AD%96%E7%95%A5%E9%A2%86%E5%9F%9F%E5%BC%80%E5%8F%91.html)
+- [第10节：实现和使用分库分表](https://bugstack.cn/md/project/lottery/%E7%AC%AC10%E8%8A%82%EF%BC%9A%E5%AE%9E%E7%8E%B0%E5%92%8C%E4%BD%BF%E7%94%A8%E5%88%86%E5%BA%93%E5%88%86%E8%A1%A8.html)
+- [第11节：声明事务领取活动领域开发](https://bugstack.cn/md/project/lottery/%E7%AC%AC11%E8%8A%82%EF%BC%9A%E5%A3%B0%E6%98%8E%E4%BA%8B%E5%8A%A1%E9%A2%86%E5%8F%96%E6%B4%BB%E5%8A%A8%E9%A2%86%E5%9F%9F%E5%BC%80%E5%8F%91.html)
+- [第12节：在应用层编排抽奖过程](https://bugstack.cn/md/project/lottery/%E7%AC%AC12%E8%8A%82%EF%BC%9A%E5%9C%A8%E5%BA%94%E7%94%A8%E5%B1%82%E7%BC%96%E6%8E%92%E6%8A%BD%E5%A5%96%E8%BF%87%E7%A8%8B.html)
+- [第13节：规则引擎量化人群参与活动](https://bugstack.cn/md/project/lottery/%E7%AC%AC13%E8%8A%82%EF%BC%9A%E8%A7%84%E5%88%99%E5%BC%95%E6%93%8E%E9%87%8F%E5%8C%96%E4%BA%BA%E7%BE%A4%E5%8F%82%E4%B8%8E%E6%B4%BB%E5%8A%A8.html)
+- [第14节：门面接口封装和对象转换](https://bugstack.cn/md/project/lottery/%E7%AC%AC14%E8%8A%82%EF%BC%9A%E9%97%A8%E9%9D%A2%E6%8E%A5%E5%8F%A3%E5%B0%81%E8%A3%85%E5%92%8C%E5%AF%B9%E8%B1%A1%E8%BD%AC%E6%8D%A2.html)
+- [第15节：搭建MQ消息组件Kafka服务环境](https://bugstack.cn/md/project/lottery/%E7%AC%AC15%E8%8A%82%EF%BC%9A%E6%90%AD%E5%BB%BAMQ%E6%B6%88%E6%81%AF%E7%BB%84%E4%BB%B6Kafka%E6%9C%8D%E5%8A%A1%E7%8E%AF%E5%A2%83.html)
+- [第16节：使用MQ解耦抽奖发货流程](https://bugstack.cn/md/project/lottery/%E7%AC%AC16%E8%8A%82%EF%BC%9A%E4%BD%BF%E7%94%A8MQ%E8%A7%A3%E8%80%A6%E6%8A%BD%E5%A5%96%E5%8F%91%E8%B4%A7%E6%B5%81%E7%A8%8B.html)
+- [第17节：引入xxl-job处理活动状态扫描](https://bugstack.cn/md/project/lottery/%E7%AC%AC17%E8%8A%82%EF%BC%9A%E5%BC%95%E5%85%A5xxl-job%E5%A4%84%E7%90%86%E6%B4%BB%E5%8A%A8%E7%8A%B6%E6%80%81%E6%89%AB%E6%8F%8F.html)
+- [第18节：扫描库表补偿发货单MQ消息](https://bugstack.cn/md/project/lottery/%E7%AC%AC18%E8%8A%82%EF%BC%9A%E6%89%AB%E6%8F%8F%E5%BA%93%E8%A1%A8%E8%A1%A5%E5%81%BF%E5%8F%91%E8%B4%A7%E5%8D%95MQ%E6%B6%88%E6%81%AF.html)
+
+</details>
+
+## 9. 部署 - 👉[**在线阅读**](https://bugstack.cn/md/devops/2019-08-12-windows%E7%8E%AF%E5%A2%83%E4%B8%8B%E5%AE%89%E8%A3%85elasticsearch6.2.2.html)
 
 - [windows环境下安装elasticsearch6.2.2](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/devops/2019-08-12-windows%E7%8E%AF%E5%A2%83%E4%B8%8B%E5%AE%89%E8%A3%85elasticsearch6.2.2.md)
 - [elasticsearch-head插件安装](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/devops/2019-08-13-elasticsearch-head%E6%8F%92%E4%BB%B6%E5%AE%89%E8%A3%85.md)
@@ -526,12 +668,21 @@
 - [一天建4个，小傅哥教你搭博客！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/devops/2021-01-24-%E4%B8%80%E5%A4%A9%E5%BB%BA4%E4%B8%AA%EF%BC%8C%E5%B0%8F%E5%82%85%E5%93%A5%E6%95%99%E4%BD%A0%E6%90%AD%E5%8D%9A%E5%AE%A2%EF%BC%81.md)
 - [Cloudreve 自建云盘实践，我说了没人能限得了我的容量和速度！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/devops/2021-04-11-Cloudreve%20%E8%87%AA%E5%BB%BA%E4%BA%91%E7%9B%98%E5%AE%9E%E8%B7%B5%EF%BC%8C%E6%88%91%E8%AF%B4%E4%BA%86%E6%B2%A1%E4%BA%BA%E8%83%BD%E9%99%90%E5%BE%97%E4%BA%86%E6%88%91%E7%9A%84%E5%AE%B9%E9%87%8F%E5%92%8C%E9%80%9F%E5%BA%A6%EF%BC%81.md)
 - [【经验分享】码农使用云服务学习，部环境、开端口、配域名、弄SSL、搭博客](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/devops/2021-06-04-%E3%80%90%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB%E3%80%91%E7%A0%81%E5%86%9C%E4%BD%BF%E7%94%A8%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%AD%A6%E4%B9%A0%EF%BC%8C%E9%83%A8%E7%8E%AF%E5%A2%83%E3%80%81%E5%BC%80%E7%AB%AF%E5%8F%A3%E3%80%81%E9%85%8D%E5%9F%9F%E5%90%8D%E3%80%81%E5%BC%84SSL%E3%80%81%E6%90%AD%E5%8D%9A%E5%AE%A2%EF%BC%81.md) 
+- [关于怎么使用 webhooks 自动部署博客，详细教程文档！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/devops/2021-11-07-%E5%85%B3%E4%BA%8E%E6%80%8E%E4%B9%88%E4%BD%BF%E7%94%A8%20webhooks%20%E8%87%AA%E5%8A%A8%E9%83%A8%E7%BD%B2%E5%8D%9A%E5%AE%A2%EF%BC%8C%E8%AF%A6%E7%BB%86%E6%95%99%E7%A8%8B%E6%96%87%E6%A1%A3%EF%BC%81.md)
 
 </details>
 
-## 9. 关于
 
-### 9.1 关于自己 - 👉[**在线阅读**](https://bugstack.cn/md/about/me/about-me.html)
+## 10. PDF 下载
+
+- [《Java 面经手册》](https://download.csdn.net/download/Yao__Shun__Yu/14932325)
+- [《手撸 Spring》](https://download.csdn.net/download/Yao__Shun__Yu/21009038)
+- [《重学Java设计模式》](https://download.csdn.net/download/Yao__Shun__Yu/19265731)
+- [《字节码编程》](https://download.csdn.net/download/Yao__Shun__Yu/12505051)
+
+## 11. 关于
+
+### 11.1 关于自己 - 👉[**在线阅读**](https://bugstack.cn/md/about/me/about-me.html)
 
 - [大学四年到毕业工作5年的学习路线资源汇总](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2020-03-31-%E5%A4%A7%E5%AD%A6%E5%9B%9B%E5%B9%B4%E5%88%B0%E6%AF%95%E4%B8%9A%E5%B7%A5%E4%BD%9C5%E5%B9%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB.md)
 - [12天，这本《重学Java设计模式》PDF书籍下载量9k，新增粉丝1400人，Github上全球推荐榜](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2020-07-25-12%E5%A4%A9%EF%BC%8C%E8%BF%99%E6%9C%AC%E3%80%8A%E9%87%8D%E5%AD%A6Java%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%E3%80%8BPDF%E4%B9%A6%E7%B1%8D%E4%B8%8B%E8%BD%BD%E9%87%8F9k%EF%BC%8C%E6%96%B0%E5%A2%9E%E7%B2%89%E4%B8%9D1400%E4%BA%BA%EF%BC%8CGithub%E4%B8%8A%E5%85%A8%E7%90%83%E6%8E%A8%E8%8D%90%E6%A6%9C.md)
@@ -543,17 +694,18 @@
 - [今天你写博客了吗](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2020-10-25-%E4%BB%8A%E5%A4%A9%E4%BD%A0%E5%86%99%E5%8D%9A%E5%AE%A2%E4%BA%86%E5%90%97.md)
 - [刚毕业不久，接私活赚了2万块！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2020-11-01-%E5%88%9A%E6%AF%95%E4%B8%9A%E4%B8%8D%E4%B9%85%EF%BC%8C%E6%8E%A5%E7%A7%81%E6%B4%BB%E8%B5%9A%E4%BA%862%E4%B8%87%E5%9D%97%EF%BC%81.md)
 - [北漂码农的我，把在大城市过成了屯子一样舒服，哈哈哈哈哈！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2020-11-29-%E5%8C%97%E6%BC%82%E7%A0%81%E5%86%9C%E7%9A%84%E6%88%91%EF%BC%8C%E6%8A%8A%E5%9C%A8%E5%A4%A7%E5%9F%8E%E5%B8%82%E8%BF%87%E6%88%90%E4%BA%86%E5%B1%AF%E5%AD%90%E4%B8%80%E6%A0%B7%E8%88%92%E6%9C%8D%EF%BC%8C%E5%93%88%E5%93%88%E5%93%88%E5%93%88%E5%93%88%EF%BC%81.md)
-- [2020总结 | 作为技术号主的一年！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2020-12-27-2020%E6%80%BB%E7%BB%93%20%7C%20%E4%BD%9C%E4%B8%BA%E6%8A%80%E6%9C%AF%E5%8F%B7%E4%B8%BB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%81.md)
+- [2020总结 | 作为技术号主的一年！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2020-12-27-2020%E6%80%BB%E7%BB%93%EF%BC%8C%E4%BD%9C%E4%B8%BA%E6%8A%80%E6%9C%AF%E5%8F%B7%E4%B8%BB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%81.md)
 - [这一年，想踏码进货一样！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2021-01-31-%E8%BF%99%E4%B8%80%E5%B9%B4%EF%BC%8C%E6%83%B3%E8%B8%8F%E7%A0%81%E8%BF%9B%E8%B4%A7%E4%B8%80%E6%A0%B7%EF%BC%81.md)
 - [小傅哥，一个有副业的码农](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2021-05-26-%E5%B0%8F%E5%82%85%E5%93%A5%EF%BC%8C%E4%B8%80%E4%B8%AA%E6%9C%89%E5%89%AF%E4%B8%9A%E7%9A%84%E7%A0%81%E5%86%9C.md)
 - [我，有10万+粉丝啦！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2021-06-20-%E6%88%91%EF%BC%8C%E6%9C%8910%E4%B8%87%2B%E7%B2%89%E4%B8%9D%E5%95%A6%EF%BC%81.md)
 - [以一己之力，生抗美团技术博客！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2021-07-03-%E4%BB%A5%E4%B8%80%E5%B7%B1%E4%B9%8B%E5%8A%9B%EF%BC%8C%E7%94%9F%E6%8A%97%E7%BE%8E%E5%9B%A2%E6%8A%80%E6%9C%AF%E5%8D%9A%E5%AE%A2%EF%BC%81.md)
 - [我在CSDN赚了1.2万](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2021-09-05-%E6%88%91%E5%9C%A8CSDN%E8%B5%9A%E4%BA%861.2%E4%B8%87.md)
 - [炸！1024，小傅哥的博客升级啦，文章开源、支持PR，冲哇！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2021-10-24-%E7%82%B8%EF%BC%811024%EF%BC%8C%E5%B0%8F%E5%82%85%E5%93%A5%E7%9A%84%E5%8D%9A%E5%AE%A2%E5%8D%87%E7%BA%A7%E5%95%A6%EF%BC%8C%E6%96%87%E7%AB%A0%E5%BC%80%E6%BA%90%E3%80%81%E6%94%AF%E6%8C%81PR%EF%BC%8C%E5%86%B2%E5%93%87%EF%BC%81.md)
+- [CodeGuide 300+文档、100+代码库，一个指导程序员写代码的，Github 仓库开源啦！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/me/2021-11-14-CodeGuide%E5%BC%80%E6%BA%90%E4%BB%93%E5%BA%93.md)
 
 </details>
 
-### 9.2 关于学习 - 👉[**在线阅读**](https://bugstack.cn/md/about/study/2020-04-30-%E8%AE%B2%E9%81%93%E7%90%86%EF%BC%8C%E5%8F%AA%E8%A6%81%E4%BD%A0%E6%98%AF%E4%B8%80%E4%B8%AA%E7%88%B1%E6%8A%98%E8%85%BE%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98%EF%BC%8C%E6%AF%95%E4%B8%9A%E6%89%BE%E5%B7%A5%E4%BD%9C%E7%9C%9F%E7%9A%84%E4%B8%8D%E9%9C%80%E8%A6%81%E5%86%8D%E8%8A%B1%E9%92%B1%E5%9F%B9%E8%AE%AD.html)
+### 11.2 关于学习 - 👉[**在线阅读**](https://bugstack.cn/md/about/study/2020-04-30-%E8%AE%B2%E9%81%93%E7%90%86%EF%BC%8C%E5%8F%AA%E8%A6%81%E4%BD%A0%E6%98%AF%E4%B8%80%E4%B8%AA%E7%88%B1%E6%8A%98%E8%85%BE%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98%EF%BC%8C%E6%AF%95%E4%B8%9A%E6%89%BE%E5%B7%A5%E4%BD%9C%E7%9C%9F%E7%9A%84%E4%B8%8D%E9%9C%80%E8%A6%81%E5%86%8D%E8%8A%B1%E9%92%B1%E5%9F%B9%E8%AE%AD.html)
 
 - [讲道理，只要你是一个爱折腾的程序员，毕业找工作真的不需要再花钱培训](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/study/2020-04-30-%E8%AE%B2%E9%81%93%E7%90%86%EF%BC%8C%E5%8F%AA%E8%A6%81%E4%BD%A0%E6%98%AF%E4%B8%80%E4%B8%AA%E7%88%B1%E6%8A%98%E8%85%BE%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98%EF%BC%8C%E6%AF%95%E4%B8%9A%E6%89%BE%E5%B7%A5%E4%BD%9C%E7%9C%9F%E7%9A%84%E4%B8%8D%E9%9C%80%E8%A6%81%E5%86%8D%E8%8A%B1%E9%92%B1%E5%9F%B9%E8%AE%AD.md)
 - [为了省钱，我用1天时间把PHP学了！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/study/2020-10-11-%E4%B8%BA%E4%BA%86%E7%9C%81%E9%92%B1%EF%BC%8C%E6%88%91%E7%94%A81%E5%A4%A9%E6%97%B6%E9%97%B4%E6%8A%8APHP%E5%AD%A6%E4%BA%86%EF%BC%81.md)
@@ -571,7 +723,7 @@
 
 </details>
 
-### 9.3 关于工作 - 👉[**在线阅读**](https://bugstack.cn/md/about/job/2020-04-11-%E5%B7%A5%E4%BD%9C%E4%B8%A4%E5%B9%B4%E7%AE%80%E5%8E%86%E5%86%99%E6%88%90%E8%BF%99%E6%A0%B7%EF%BC%8C%E8%B0%81%E8%A6%81%E4%BD%A0%E5%91%80%EF%BC%81.html)
+### 11.3 关于工作 - 👉[**在线阅读**](https://bugstack.cn/md/about/job/2020-04-11-%E5%B7%A5%E4%BD%9C%E4%B8%A4%E5%B9%B4%E7%AE%80%E5%8E%86%E5%86%99%E6%88%90%E8%BF%99%E6%A0%B7%EF%BC%8C%E8%B0%81%E8%A6%81%E4%BD%A0%E5%91%80%EF%BC%81.html)
 
 - [工作两年简历写成这样，谁要你呀！](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/job/2020-04-11-%E5%B7%A5%E4%BD%9C%E4%B8%A4%E5%B9%B4%E7%AE%80%E5%8E%86%E5%86%99%E6%88%90%E8%BF%99%E6%A0%B7%EF%BC%8C%E8%B0%81%E8%A6%81%E4%BD%A0%E5%91%80%EF%BC%81.md)
 - [程序员为什么热衷于造轮子，升职加薪吗？](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/job/2020-09-20-%E7%A8%8B%E5%BA%8F%E5%91%98%E4%B8%BA%E4%BB%80%E4%B9%88%E7%83%AD%E8%A1%B7%E4%BA%8E%E9%80%A0%E8%BD%AE%E5%AD%90%EF%BC%8C%E5%8D%87%E8%81%8C%E5%8A%A0%E8%96%AA%E5%90%97%EF%BC%9F.md)
@@ -585,7 +737,7 @@
 
 </details>
 
-## 10. 转载分享
+## 12. 转载分享
 
 建立本开源项目的初衷是基于个人学习与工作中对 Java 相关技术栈的总结记录，在这里也希望能帮助一些在学习 Java 过程中遇到问题的小伙伴，如果您需要转载本仓库的一些文章到自己的博客，请按照以下格式注明出处，谢谢合作。
 
@@ -595,12 +747,12 @@
 来源：bugstack虫洞栈
 ```                  
 
-## 11. 参与贡献
+## 13. 参与贡献
 
 1. 如果您对本项目有任何建议或发现文中内容有误的，欢迎提交 issues 进行指正。
 2. 对于文中我没有涉及到知识点，欢迎提交 PR。
 
-## 12. 与我联系
+## 14. 与我联系
 
 - **加群交流** 本群的宗旨是给大家提供一个良好的技术学习交流平台，所以杜绝一切广告！由于微信群人满 100 之后无法加入，请扫描下方二维码先添加作者 “小傅哥” 微信(fustack)，备注：加群。
 
@@ -610,7 +762,7 @@
 
 <img src="https://bugstack.cn/images/personal/qrcode.png" width="180px">
 
-## 13. 致谢
+## 15. 致谢
 
 感谢以下人员对本仓库做出的贡献或者对小傅哥的赞赏，当然不仅仅只有这些贡献者，这里就不一一列举了。如果你希望被添加到这个名单中，并且提交过 Issue 或者 PR，请与我联系。
 
@@ -625,4 +777,6 @@
 <a href="https://github.com/MichaelHan0228">
     <img src="https://avatars.githubusercontent.com/u/33157567?v=4" style="border-radius:5px" width="50px">
 </a>
-
+<a href="https://github.com/lyx0410">
+    <img src="https://avatars.githubusercontent.com/u/36250713?v=4" style="border-radius:5px" width="50px">
+</a>
