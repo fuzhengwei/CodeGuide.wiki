@@ -7,6 +7,7 @@
 - 👉 如果你不知道自己要从哪开始、要学什么、有什么结果，请看 [阅读指南](https://bugstack.cn/md/other/guide-to-reading.html) 这是一个码农研发人员提升自身技术栈广度和深度的经验之路，也是小傅哥的亲身学习经历汇总！
 - 👉 如果你是刚入行、在外包、跨语言学习、想跳槽大厂、缺少学习动力等，可以阅读小傅哥的成长故事，这个系列包括了我的个人在外包到大厂的成长、跳槽的过程、互联网的学习经历 Go -> [关于小傅哥](https://bugstack.cn/md/about/me/2020-08-25-13%E5%B9%B4%E6%AF%95%E4%B8%9A%EF%BC%8C%E7%94%A8%E4%B8%A4%E5%B9%B4%E6%97%B6%E9%97%B4%E4%BB%8E%E5%A4%96%E5%8C%85%E8%B5%B0%E8%BF%9B%E4%BA%92%E8%81%94%E7%BD%91%E5%A4%A7%E5%8E%82.html)
 - 👉 推荐 [在线阅读 bugstack.cn](https://bugstack.cn) (Github 访问速度比较慢可能会导致部分图片无法刷新出来)
+- 👉 **【重要】** 源码下载指引：小傅哥博客【设计模式、Spring、字节码、插件、中间件等】涉及到的全部源码地址：[Go -> 源码索引](https://github.com/fuzhengwei/CodeGuide#1-%E6%BA%90%E7%A0%81)
 - **云服务器**：[60元1年，180元3年，新人服务器](https://www.aliyun.com/minisite/goods?taskPkg=1111ydsrwb&pkgSid=11388&recordId=1033318&userCode=is4kfbdt) 云服务学习视频课程：[📺B站 `小傅哥の码场`](https://space.bilibili.com/15637440/channel/seriesdetail?sid=479958)
 
 <br/>
@@ -45,6 +46,48 @@
 5. **我的书籍**：[《重学Java设计模式》](https://item.jd.com/13218336.html) - 这是一本基于互联网真实案例编写的Java设计模式实践图书。全书以解决方案为核心，从实际开发业务中抽离出交易、营销、规则引擎、中间件、框架源码等22个真实场景，对设计模式进行全面、彻底的分析。
 6. **知识星球**：[码农会锁](https://t.zsxq.com/jAi2nUf) - 技术解答/简历批阅/成长指导/内容分享/实战项目 - [《Lottery 抽奖系统 - 基于领域驱动设计的四层架构实践》](https://codechina.csdn.net/KnowledgePlanet/Lottery)
 7. **转载须知** ：以下所有文章如非文首说明皆为我（小傅哥）的原创，转载在文首注明出处，如发现恶意抄袭/搬运，会动用法律武器维护自己的权益。让我们一起维护一个良好的技术创作环境！⛽️
+
+## ⛳ 目录
+
+1. [源码](https://github.com/fuzhengwei/CodeGuide#1-%E6%BA%90%E7%A0%81) - :octocat: 公众号：[`bugstack虫洞栈`](https://bugstack.cn/images/personal/qrcode.png) 文章所涉及到的全部开源代码
+2. [Java](https://github.com/fuzhengwei/CodeGuide#2-java)
+    - [2.1 面经手册](https://github.com/fuzhengwei/CodeGuide#21-%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8C---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)  `涵盖：数据结构、算法逻辑、并发编程、JVM、面试现场`
+    - [2.2 用Java实现JVM](https://github.com/fuzhengwei/CodeGuide#22-%E7%94%A8java%E5%AE%9E%E7%8E%B0jvm---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [2.3 基础技术](https://github.com/fuzhengwei/CodeGuide#23-%E5%9F%BA%E7%A1%80%E6%8A%80%E6%9C%AF---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+3. [Spring](https://github.com/fuzhengwei/CodeGuide#3-spring)
+    - [3.1 Spring 手撸专栏](https://github.com/fuzhengwei/CodeGuide#31-spring-%E6%89%8B%E6%92%B8%E4%B8%93%E6%A0%8F---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [3.2 Spring Cloud](https://github.com/fuzhengwei/CodeGuide#32-spring-cloud---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [3.3 源码分析(Mybatis、Quartz)](https://github.com/fuzhengwei/CodeGuide#33-%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90mybatisquartz---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+4. [面向对象](https://github.com/fuzhengwei/CodeGuide#4-%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1)
+    - [4.1 设计模式](https://github.com/fuzhengwei/CodeGuide#41-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [4.2 系统架构](https://github.com/fuzhengwei/CodeGuide#42-%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [4.3 开发规范&事故](https://github.com/fuzhengwei/CodeGuide#43-%E5%BC%80%E5%8F%91%E8%A7%84%E8%8C%83%E4%BA%8B%E6%95%85---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+5. [中间件](https://github.com/fuzhengwei/CodeGuide#5-%E4%B8%AD%E9%97%B4%E4%BB%B6)
+    - [5.1 SpringBoot 中间件开发](https://github.com/fuzhengwei/CodeGuide#51-springboot-%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%BC%80%E5%8F%91---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [5.2 IDEA-Plugin](https://github.com/fuzhengwei/CodeGuide#52-idea-plugin---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+6. [Netty 4.x](https://github.com/fuzhengwei/CodeGuide#6-netty-4x)
+    - [6.1 基础入门篇](https://github.com/fuzhengwei/CodeGuide#61-%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8%E7%AF%87---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [6.2 中级拓展篇](https://github.com/fuzhengwei/CodeGuide#62-%E4%B8%AD%E7%BA%A7%E6%8B%93%E5%B1%95%E7%AF%87---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [6.3 高级应用篇](https://github.com/fuzhengwei/CodeGuide#63-%E9%AB%98%E7%BA%A7%E5%BA%94%E7%94%A8%E7%AF%87---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [6.4 源码分析篇](https://github.com/fuzhengwei/CodeGuide#64-%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90%E7%AF%87---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+7. [字节码编程](https://github.com/fuzhengwei/CodeGuide#7-%E5%AD%97%E8%8A%82%E7%A0%81%E7%BC%96%E7%A8%8B)
+    - [7.1 框架](https://github.com/fuzhengwei/CodeGuide#71-%E6%A1%86%E6%9E%B6---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [7.2 全链路监控](https://github.com/fuzhengwei/CodeGuide#72-%E5%85%A8%E9%93%BE%E8%B7%AF%E7%9B%91%E6%8E%A7---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [7.3 文档(ASM-DOC)](https://github.com/fuzhengwei/CodeGuide#73-%E6%96%87%E6%A1%A3asm-doc---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+8. [💯实战项目](https://github.com/fuzhengwei/CodeGuide#8-%E5%AE%9E%E6%88%98%E9%A1%B9%E7%9B%AE)
+    - [IM Netty 仿PC端微信](https://github.com/fuzhengwei/CodeGuide#81-im-netty-%E4%BB%BFpc%E7%AB%AF%E5%BE%AE%E4%BF%A1---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)    
+    - [SpringBoot 中间件设计和开发](https://github.com/fuzhengwei/CodeGuide#82-springboot-%E4%B8%AD%E9%97%B4%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BC%80%E5%8F%91---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)    
+    - [Lottery 分布式抽奖系统](https://github.com/fuzhengwei/CodeGuide#83-lottery-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB) - `基于领域驱动设计的四层架构实践`   
+9. [部署 Dev-Ops](https://github.com/fuzhengwei/CodeGuide#8-%E9%83%A8%E7%BD%B2---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)    
+10. [📚PDF 下载](https://github.com/fuzhengwei/CodeGuide#10-pdf-%E4%B8%8B%E8%BD%BD)
+11. [关于](https://github.com/fuzhengwei/CodeGuide#8-%E5%85%B3%E4%BA%8E)
+    - [9.1 关于自己](https://github.com/fuzhengwei/CodeGuide#91-%E5%85%B3%E4%BA%8E%E8%87%AA%E5%B7%B1---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [9.2 关于学习](https://github.com/fuzhengwei/CodeGuide#92-%E5%85%B3%E4%BA%8E%E5%AD%A6%E4%B9%A0---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+    - [9.3 关于工作](https://github.com/fuzhengwei/CodeGuide#93-%E5%85%B3%E4%BA%8E%E5%B7%A5%E4%BD%9C---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+12. [转载分享](https://github.com/fuzhengwei/CodeGuide#10-%E8%BD%AC%E8%BD%BD%E5%88%86%E4%BA%AB) 
+13. [参与贡献](https://github.com/fuzhengwei/CodeGuide#11-%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE) 🍁 `留下你的学习的Issue、PR，与同好同行、共同成长`
+14. [与我联系](https://github.com/fuzhengwei/CodeGuide#12-%E4%B8%8E%E6%88%91%E8%81%94%E7%B3%BB) 🐾 `加入拥有技术初心纯粹的交流群`
+15. [:rose: 致谢](https://github.com/fuzhengwei/CodeGuide#13-%E8%87%B4%E8%B0%A2)   
 
 ## 1. 源码
 
@@ -333,6 +376,7 @@
 - [《IntelliJ IDEA 插件开发》第1节：两种方式创建插件工程](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/assembly/idea-plugin/2021-10-18-%E3%80%8AIntelliJ%20IDEA%20%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E3%80%8B%E7%AC%AC%E4%B8%80%E8%8A%82%EF%BC%9A%E4%B8%A4%E7%A7%8D%E6%96%B9%E5%BC%8F%E5%88%9B%E5%BB%BA%E6%8F%92%E4%BB%B6%E5%B7%A5%E7%A8%8B.md)
 - [《IntelliJ IDEA 插件开发》第2节：配置窗体和侧边栏窗体的使用](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/assembly/idea-plugin/2021-11-03-%E3%80%8AIntelliJ%20IDEA%20%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E3%80%8B%E7%AC%AC%E4%BA%8C%E8%8A%82%EF%BC%9A%E9%85%8D%E7%BD%AE%E7%AA%97%E4%BD%93%E5%92%8C%E4%BE%A7%E8%BE%B9%E6%A0%8F%E7%AA%97%E4%BD%93%E7%9A%84%E4%BD%BF%E7%94%A8.md)
 - [《IntelliJ IDEA 插件开发》第3节：开发工具栏和Tab页，展示股票行情和K线](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/assembly/idea-plugin/2021-11-18-%E3%80%8AIntelliJ%20IDEA%20%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E3%80%8B%E7%AC%AC%E4%B8%89%E8%8A%82%EF%BC%9A%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E6%A0%8F%E5%92%8CTab%E9%A1%B5%EF%BC%8C%E5%B1%95%E7%A4%BA%E8%82%A1%E7%A5%A8%E8%A1%8C%E6%83%85%E5%92%8CK%E7%BA%BF.md)
+- [《IntelliJ IDEA 插件开发》第4节：扩展创建工程向导步骤，开发DDD脚手架](#)
 
 ## 6. Netty 4.x 
 
@@ -723,6 +767,7 @@
 - [BATJTMD，大厂招聘，都招什么样Java程序员？](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/job/2020-11-15-BATJTMD%EF%BC%8C%E5%A4%A7%E5%8E%82%E6%8B%9B%E8%81%98%EF%BC%8C%E9%83%BD%E6%8B%9B%E4%BB%80%E4%B9%88%E6%A0%B7Java%E7%A8%8B%E5%BA%8F%E5%91%98%EF%BC%9F.md)
 - [工作3年，看啥资料能月薪30K？](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/job/2020-12-20-%E5%B7%A5%E4%BD%9C3%E5%B9%B4%EF%BC%8C%E7%9C%8B%E5%95%A5%E8%B5%84%E6%96%99%E8%83%BD%E6%9C%88%E8%96%AA30K%EF%BC%9F.md)
 - [半年筛选了400+份简历，告诉你怎么写会被撩](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/job/2021-02-24-%E5%8D%8A%E5%B9%B4%E7%AD%9B%E9%80%89%E4%BA%86400%2B%E4%BB%BD%E7%AE%80%E5%8E%86%EF%BC%8C%E5%91%8A%E8%AF%89%E4%BD%A0%E6%80%8E%E4%B9%88%E5%86%99%E4%BC%9A%E8%A2%AB%E6%92%A9.md)
+- [刚提测就改需求，我是渣男吗？](https://github.com/fuzhengwei/CodeGuide/blob/master/docs/md/about/job/2021-12-02-%E5%88%9A%E6%8F%90%E6%B5%8B%E5%B0%B1%E6%94%B9%E9%9C%80%E6%B1%82%EF%BC%8C%E6%88%91%E6%98%AF%E6%B8%A3%E7%94%B7%E5%90%97.md)
 
 </details>
 
