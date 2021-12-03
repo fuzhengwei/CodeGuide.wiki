@@ -60,10 +60,10 @@
 - [`JavaBooks` - 程序员常读书单](https://github.com/itwanger/JavaBooks)
 - [`mall` - 一整套电商系统](https://github.com/macrozheng/mall)
 
-### [转载分享](#9-转载分享)
+### [转载分享](#12-%E8%BD%AC%E8%BD%BD%E5%88%86%E4%BA%AB)
 
-### [参与贡献](#10-参与贡献)
+### [参与贡献](#13-参与贡献)
 
-### [与我联系 :love_letter:](#11-与我联系)
+### [与我联系 :love_letter:](#14-与我联系)
 
-### [致谢](#12-致谢)
+### [致谢](#14-致谢)
