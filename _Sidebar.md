@@ -39,12 +39,12 @@
     - [IM Netty 仿PC端微信](https://github.com/fuzhengwei/CodeGuide/wiki#81-im-netty-%E4%BB%BFpc%E7%AB%AF%E5%BE%AE%E4%BF%A1---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
     - [SpringBoot 中间件设计和开发](https://github.com/fuzhengwei/CodeGuide/wiki#82-springboot-%E4%B8%AD%E9%97%B4%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BC%80%E5%8F%91---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
     - [Lottery 分布式抽奖系统](https://github.com/fuzhengwei/CodeGuide/wiki#83-lottery-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8A%BD%E5%A5%96%E7%B3%BB%E7%BB%9F---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
-9. [部署 Dev-Ops](#8-%E9%83%A8%E7%BD%B2---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)    
-10. [📚PDF 下载](https://github.com/fuzhengwei/CodeGuide/wiki#10-pdf-%E4%B8%8B%E8%BD%BD)
-11. [关于](#8-%E5%85%B3%E4%BA%8E)
-    - [9.1 关于自己](#91-%E5%85%B3%E4%BA%8E%E8%87%AA%E5%B7%B1---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
-    - [9.2 关于学习](#92-%E5%85%B3%E4%BA%8E%E5%AD%A6%E4%B9%A0---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
-    - [9.3 关于工作](#93-%E5%85%B3%E4%BA%8E%E5%B7%A5%E4%BD%9C---%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+9. [部署 Dev-Ops](#9-部署---在线阅读)    
+10. [📚PDF 下载](#10-pdf-下载)
+11. [关于](#11-关于)
+    - [11.1 关于自己](#111-关于自己---在线阅读)
+    - [11.2 关于学习](#112-关于学习---在线阅读)
+    - [11.3 关于工作](#113-关于工作---在线阅读)
 
 **:kiss: 精选**
 
