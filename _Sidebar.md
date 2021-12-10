@@ -2,14 +2,12 @@
 
 **:earth_asia: 知识星球**：[码农会锁](https://t.zsxq.com/jAi2nUf)
 
-实战项目：「`DDD+RPC分布式抽奖系统`」、专属小册、问题解答、简历指导、架构图稿、视频课程
-
 <div align="center">
     <img src="https://bugstack.cn/images/personal/xingqiu.png" width="180px">
 </div>
 
 <div align="center">
-    <a href="https://t.zsxq.com/jAi2nUf" style="text-decoration:none">知识星球：码农会锁</a>
+    <a href="https://t.zsxq.com/jAi2nUf" style="text-decoration:none">实战项目：「DDD+RPC分布式抽奖系统」、专属小册、问题解答、简历指导、架构图稿、视频课程</a>
 </div>
 
 **:dragon_face: 头条**
