@@ -74,4 +74,20 @@
 
 ### [与我联系 :love_letter:](#14-与我联系)
 
+- **加群交流** 本群的宗旨是给大家提供一个良好的技术学习交流平台，所以杜绝一切广告！由于微信群人满 100 之后无法加入，请扫描下方二维码先添加作者 “小傅哥” 微信(fustack)，备注：加群。
+
+<div align="center">
+    <img src="https://bugstack.cn/images/personal/fustack.png" width="180px">
+    <div>微信：fustack</div>
+</div>
+
+<br/>
+
+- **公众号(bugstack虫洞栈)** - 沉淀、分享、成长，专注于原创专题案例，以最易学习编程的方式分享知识，让自己和他人都能有所收获。
+
+<div align="center">
+    <img src="https://bugstack.cn/images/personal/qrcode.png" width="180px">
+    <div>公众号：bugstack虫洞栈</div>
+</div>
+
 ### [致谢](#15-致谢)
