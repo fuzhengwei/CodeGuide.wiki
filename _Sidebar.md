@@ -1,5 +1,13 @@
 **[:memo: 首页]()**
 
+**:earth_asia: 星球** 
+
+实战项目：「DDD+RPC分布式抽奖系统」、专属小册、问题解答、简历指导、架构图稿、视频课程
+
+![](https://bugstack.cn/images/personal/xingqiu.png)
+
+**知识星球**：码农会锁
+
 **:dragon_face: 头条**
 
 - [💥 `🎁 Lottery 抽奖系统`](https://t.zsxq.com/jAi2nUf) - 基于领域驱动设计的四层架构的互联网分布式开发实践
