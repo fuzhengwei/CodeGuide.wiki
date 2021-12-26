@@ -6,10 +6,6 @@
     <img src="https://bugstack.cn/images/personal/xingqiu.png" width="180px">
 </div>
 
-<div align="center">
-    <img src="https://bugstack.cn/images/article/project/lottery/introduce/system-list.png" width="220px">
-</div>
-
 **实战项目**：「[`DDD+RPC分布式抽奖系统`](https://bugstack.cn/md/project/lottery/Part-2/%E7%AC%AC01%E8%8A%82%EF%BC%9A%E5%BC%80%E7%AF%87%E4%BB%8B%E7%BB%8D.html)」、专属小册、问题解答、简历指导、架构图稿、视频课程
 
 **:dragon_face: 头条**
